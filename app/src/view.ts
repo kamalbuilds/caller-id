@@ -84,6 +84,15 @@ const orderLine = (card: CallCard, riskPct: number): string | null => {
   return `risk ${fmt(riskPct)}%  ${fmt(o.size)} ${card.coin}  ${o.leverage}x  liq ${fmt(Math.round(o.liqPx))}`
 }
 
+export const shortReason = (card: CallCard): string => {
+  if ('reject' in card.order && /not listed/i.test(card.order.reject)) return 'not on HL'
+  if (card.entryState === 'MISSED') return 'missed'
+  if (card.entryState === 'CHASING') return 'chasing'
+  if ('reject' in card.order) return 'risk cap'
+  if (card.record.closed < 5) return 'unproven'
+  return card.screen === 'voicemail' ? 'below bar' : 'ringing'
+}
+
 export const renderIncoming = (card: CallCard, riskPct: number): string => {
   const lines = [`INCOMING  @${card.handle}`, tradeLine(card), tpLine(card), recordLine(card)]
   if (card.statedLeverage != null && card.record.liqAtStated.of > 0) {
@@ -123,7 +132,10 @@ export const renderVoicemail = (cards: CallCard[]): string => {
   const newest = [...cards].sort((a, b) => b.postedAt.localeCompare(a.postedAt))
   const lines = [`VOICEMAIL  ${newest.length}`]
   for (const c of newest.slice(0, MAX_LINES - 1)) {
-    lines.push(`@${c.handle} ${c.side === 'long' ? 'L' : 'S'} ${c.coin} ${c.screenReason}`)
+    const reason = shortReason(c)
+    const suffix = ` ${c.side === 'long' ? 'L' : 'S'} ${c.coin} ${reason}`
+    const handle = c.handle.slice(0, Math.max(0, MAX_CHARS - suffix.length - 1))
+    lines.push(`@${handle}${suffix}`)
   }
   if (newest.length === 0) lines.push('none')
   return fit(lines)
