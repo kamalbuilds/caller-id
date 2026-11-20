@@ -21,6 +21,9 @@ They see the notification, unlock the phone, read the call, open the exchange, s
 
 ## What makes it ours
 
+No caller has to join for a grade to exist: Caller ID reads the channels that already post calls, so supply is there on day one and the first user is served alone.
+
+
 The graded call ledger: every call we see, stored at first sight with its timestamp, replayed on Hyperliquid candles, and kept even if the channel edits or deletes it.
 
 ## The bar for "it works"
