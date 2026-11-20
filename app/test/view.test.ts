@@ -83,3 +83,17 @@ test('a declined call does not ring again on the next feed poll', () => {
   s = reduce(s, { type: 'feed', ringing: card, voicemail: [] })
   assert.equal(s.screen, 'waiting')
 })
+
+test('voicemail lines carry a short reason code, never a sentence cut mid-word', async () => {
+  const { shortReason } = await import('../src/view.ts')
+  const rec = (closed: number, avgR: number | null) => ({ ...card.record, closed, avgR })
+  assert.equal(shortReason({ ...card, order: { reject: 'ONG is not listed on Hyperliquid' }, entryState: 'MISSED' }), 'not on HL')
+  assert.equal(shortReason({ ...card, entryState: 'MISSED' }), 'missed')
+  assert.equal(shortReason({ ...card, entryState: 'CHASING' }), 'chasing')
+  assert.equal(shortReason({ ...card, order: { reject: 'open risk 4.5% + 1% would exceed the 5% account risk cap' } }), 'risk cap')
+  assert.equal(shortReason({ ...card, record: rec(2, 1) }), 'unproven')
+  assert.equal(shortReason({ ...card, record: rec(10, -0.2) }), 'below bar')
+  const vm = renderVoicemail([{ ...card, entryState: 'MISSED', screen: 'voicemail', screenReason: 'The move is already past the halfway point to TP1 or through the stop.' }])
+  assert.ok(vm.includes('missed'))
+  assert.ok(!vm.includes('The move'))
+})
