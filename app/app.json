@@ -1,0 +1,1 @@
+{"package_id": "com.callerid.g2", "edition": "202601", "name": "Caller ID", "version": "0.1.0", "min_app_version": "2.0.0", "min_sdk_version": "0.0.10", "entrypoint": "index.html", "permissions": [{"name": "network", "desc": "Fetch the screened call feed and answer or decline calls on the Caller ID server.", "whitelist": ["http://localhost:8787"]}], "supported_languages": ["en"]}
