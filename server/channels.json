@@ -1,0 +1,276 @@
+{
+ "updated": "2026-11-20T16:21:06.699Z",
+ "source": "Litmusignals public rating API handles, scanned with server/src/parse.ts",
+ "channels": [
+  {
+   "handle": "cryptoconnectionpublic",
+   "calls": 20,
+   "lastCallAt": "2026-11-20T15:18:15.000Z"
+  },
+  {
+   "handle": "valuealphacrypto",
+   "calls": 18,
+   "lastCallAt": "2026-11-20T15:20:05.000Z"
+  },
+  {
+   "handle": "kuoalaofficial",
+   "calls": 17,
+   "lastCallAt": "2026-11-20T16:05:47.000Z"
+  },
+  {
+   "handle": "coinwiretradingfree",
+   "calls": 14,
+   "lastCallAt": "2026-11-20T13:12:37.000Z"
+  },
+  {
+   "handle": "stolentokenai",
+   "calls": 13,
+   "lastCallAt": "2026-11-13T04:02:57.000Z"
+  },
+  {
+   "handle": "andyxbt0",
+   "calls": 12,
+   "lastCallAt": "2026-11-20T15:45:54.000Z"
+  },
+  {
+   "handle": "kriptoanalizlerimm",
+   "calls": 12,
+   "lastCallAt": "2026-11-20T16:12:05.000Z"
+  },
+  {
+   "handle": "mmmcryptoteam",
+   "calls": 12,
+   "lastCallAt": "2026-11-20T09:54:17.000Z"
+  },
+  {
+   "handle": "waqarzakaweex01",
+   "calls": 12,
+   "lastCallAt": "2026-11-20T15:46:30.000Z"
+  },
+  {
+   "handle": "weexfuturespot",
+   "calls": 12,
+   "lastCallAt": "2026-11-20T15:16:36.000Z"
+  },
+  {
+   "handle": "cryptofutureking",
+   "calls": 11,
+   "lastCallAt": "2026-11-16T06:17:54.000Z"
+  },
+  {
+   "handle": "crypto_green_001",
+   "calls": 10,
+   "lastCallAt": "2026-11-20T09:54:50.000Z"
+  },
+  {
+   "handle": "yunboma_binance_copytrades1",
+   "calls": 10,
+   "lastCallAt": "2026-11-20T15:45:44.000Z"
+  },
+  {
+   "handle": "thetraderoom_signals",
+   "calls": 7,
+   "lastCallAt": "2026-11-20T15:46:30.000Z"
+  },
+  {
+   "handle": "altcoinmoefree1",
+   "calls": 6,
+   "lastCallAt": "2026-11-20T15:16:23.000Z"
+  },
+  {
+   "handle": "altfinsignalfeed",
+   "calls": 6,
+   "lastCallAt": "2026-11-20T13:56:34.000Z"
+  },
+  {
+   "handle": "alwayswintradesbycf",
+   "calls": 6,
+   "lastCallAt": "2026-11-13T15:59:48.000Z"
+  },
+  {
+   "handle": "gocryptosignals",
+   "calls": 6,
+   "lastCallAt": "2026-11-20T15:46:26.000Z"
+  },
+  {
+   "handle": "bahascryptobarengrico",
+   "calls": 5,
+   "lastCallAt": "2026-11-19T15:15:51.000Z"
+  },
+  {
+   "handle": "crypto_wave_indonesiasignal",
+   "calls": 5,
+   "lastCallAt": "2026-11-20T15:46:27.000Z"
+  },
+  {
+   "handle": "cryptoexpertpump",
+   "calls": 5,
+   "lastCallAt": "2026-11-20T15:41:27.000Z"
+  },
+  {
+   "handle": "cryptohunter_0fficial",
+   "calls": 5,
+   "lastCallAt": "2026-11-20T15:46:26.000Z"
+  },
+  {
+   "handle": "jkfllgk",
+   "calls": 5,
+   "lastCallAt": "2026-11-20T16:03:30.000Z"
+  },
+  {
+   "handle": "binance_free_crypto_signal1",
+   "calls": 4,
+   "lastCallAt": "2026-11-20T15:46:26.000Z"
+  },
+  {
+   "handle": "bitgetsignals_futurespot",
+   "calls": 4,
+   "lastCallAt": "2026-11-20T15:47:12.000Z"
+  },
+  {
+   "handle": "fortressfutures1",
+   "calls": 4,
+   "lastCallAt": "2026-11-20T15:46:00.000Z"
+  },
+  {
+   "handle": "qvcryptosignals",
+   "calls": 4,
+   "lastCallAt": "2026-11-19T08:56:49.000Z"
+  },
+  {
+   "handle": "thebigbullcryptosignals",
+   "calls": 4,
+   "lastCallAt": "2026-11-20T09:31:43.000Z"
+  },
+  {
+   "handle": "binancecryptomillions",
+   "calls": 3,
+   "lastCallAt": "2026-11-20T13:53:53.000Z"
+  },
+  {
+   "handle": "binancepump_tracker1",
+   "calls": 3,
+   "lastCallAt": "2026-11-12T13:52:08.000Z"
+  },
+  {
+   "handle": "bullsthrivecrypt0",
+   "calls": 3,
+   "lastCallAt": "2026-11-20T15:22:10.000Z"
+  },
+  {
+   "handle": "crypto_free_trading_signal",
+   "calls": 3,
+   "lastCallAt": "2026-11-20T13:52:40.000Z"
+  },
+  {
+   "handle": "cryptoalexandros_signals",
+   "calls": 3,
+   "lastCallAt": "2026-11-20T13:56:09.000Z"
+  },
+  {
+   "handle": "cryptowhalepumpsss",
+   "calls": 3,
+   "lastCallAt": "2026-11-20T14:57:36.000Z"
+  },
+  {
+   "handle": "estrofficiall",
+   "calls": 3,
+   "lastCallAt": "2026-11-20T15:16:23.000Z"
+  },
+  {
+   "handle": "trade_withuk500",
+   "calls": 3,
+   "lastCallAt": "2026-11-20T14:39:26.000Z"
+  },
+  {
+   "handle": "uscryptoo2",
+   "calls": 3,
+   "lastCallAt": "2026-11-20T15:27:09.000Z"
+  },
+  {
+   "handle": "veloxzonevipp",
+   "calls": 3,
+   "lastCallAt": "2026-11-20T15:15:36.000Z"
+  },
+  {
+   "handle": "zorathzzzz_x",
+   "calls": 3,
+   "lastCallAt": "2026-11-20T15:16:56.000Z"
+  },
+  {
+   "handle": "binancetradersmongolia",
+   "calls": 2,
+   "lastCallAt": "2026-10-29T12:20:49.000Z"
+  },
+  {
+   "handle": "binansekillers",
+   "calls": 2,
+   "lastCallAt": "2026-11-18T05:52:53.000Z"
+  },
+  {
+   "handle": "bitgetfuturesfx",
+   "calls": 2,
+   "lastCallAt": "2026-11-13T07:15:16.000Z"
+  },
+  {
+   "handle": "bybitcqs",
+   "calls": 2,
+   "lastCallAt": "2026-11-20T12:07:29.000Z"
+  },
+  {
+   "handle": "canvaprime",
+   "calls": 2,
+   "lastCallAt": "2026-11-14T10:21:11.000Z"
+  },
+  {
+   "handle": "craig_percoco_signals",
+   "calls": 2,
+   "lastCallAt": "2026-11-20T14:10:43.000Z"
+  },
+  {
+   "handle": "crypto_jargon6",
+   "calls": 2,
+   "lastCallAt": "2026-11-20T14:52:18.000Z"
+  },
+  {
+   "handle": "cryptofuturetraderz",
+   "calls": 2,
+   "lastCallAt": "2026-11-20T15:47:13.000Z"
+  },
+  {
+   "handle": "cryptomagnetz0",
+   "calls": 2,
+   "lastCallAt": "2026-11-20T15:46:26.000Z"
+  },
+  {
+   "handle": "cryptoprofitz0",
+   "calls": 2,
+   "lastCallAt": "2026-11-20T15:45:59.000Z"
+  },
+  {
+   "handle": "cryptopulsemartix",
+   "calls": 2,
+   "lastCallAt": "2026-11-20T09:27:36.000Z"
+  },
+  {
+   "handle": "cryptosensei14",
+   "calls": 2,
+   "lastCallAt": "2026-11-19T18:41:21.000Z"
+  },
+  {
+   "handle": "hhhhhsdc",
+   "calls": 2,
+   "lastCallAt": "2026-11-18T10:51:34.000Z"
+  },
+  {
+   "handle": "kingftpsignals",
+   "calls": 2,
+   "lastCallAt": "2026-11-20T14:26:45.000Z"
+  },
+  {
+   "handle": "pakgurucrypto",
+   "calls": 2,
+   "lastCallAt": "2026-09-25T13:57:12.000Z"
+  }
+ ]
+}
