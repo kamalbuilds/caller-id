@@ -20,3 +20,14 @@
 | 11-27 | voice ("half", "close"), report card | X thread with graded channel table | graded calls (target 1,000) |
 | 11-28 | demo film, README | DoraHacks submission | |
 | 11-29 | submit before 23:59 GMT+4 | | |
+
+## Acquisition math
+
+| Lever | Number | Source |
+|---|---|---|
+| Subscribers across graded signal channels | 28M across 1,439 channels | https://litmusignals.com/ |
+| Users already paying to act on Telegram calls | 10.4K MAU, Cornix mini app | https://appss.tg/app/cornix-trading |
+| Builder-code interface revenue, best case on Hyperliquid | $17.0M / 30d (Axiom) | https://api.llama.fi/overview/fees?dataType=dailyFees |
+| Builder-code interface, social-trading comparable | $2.2M / 30d (fomo Perps) | same |
+
+First 30 days after the hackathon: 20 callers with a public grade page, 1,000 bot users, 100 users answering calls weekly through the builder code.
