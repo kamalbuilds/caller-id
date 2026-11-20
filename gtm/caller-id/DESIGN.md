@@ -8,7 +8,7 @@ Call posted in a channel -> lens rings (INCOMING CALL, caller handle) -> caller 
 
 ## Screens
 
-- Incoming: caller handle, side, coin, entry, stop, targets; record (calls, TP1 %, avg R after fees, late %); your order (risk %, size). Spike: spikes/sim/before.png.
+- Incoming: caller handle, side, coin, entry, stop, targets; record (calls, TP1 %, avg R after fees, late %); entry check (price now vs entry: TAKEABLE / CHASING +x% / MISSED, since ChainRated found 49% of replayed calls hit target before entry); your order (risk %, size). Spike: spikes/sim/before.png.
 - Answered: fill price, size, stop on book, live PnL in R.
 - Declined: one line, then back to waiting.
 - Waiting: last call time per channel, open positions count.

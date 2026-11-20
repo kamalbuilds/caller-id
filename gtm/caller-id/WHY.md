@@ -15,7 +15,7 @@ They see the notification, unlock the phone, read the call, open the exchange, s
 ## Why caller-id and not the others
 
 - Cornix: executes every call blind and set-and-forget. Caller ID asks every time and shows the grade first.
-- ChainRated, x-trades.live: grade channels on a website. Caller ID puts the grade on the call, at the moment of the call, next to the order.
+- ChainRated, Litmusignals, SignalTrack: grade channels on a website after the fact. x-trades.live shows running calls next to the caller's RR and rank, on the web. Caller ID puts a Hyperliquid-specific grade and an entry-still-valid check on the call, on the lens, next to an order you confirm.
 - Telegram clients on G2 (Chesly, G2gram, Elegram): show the message. Caller ID turns it into a graded, sized, one-tap order.
 - Exchange app on the phone: five steps, two hands, no record of the caller.
 
