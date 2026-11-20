@@ -86,3 +86,14 @@ test('pickInterval uses the finest candles Hyperliquid still serves for that age
   assert.equal(pickInterval(now - 30 * 864e5, now), '15m')
   assert.equal(pickInterval(now - 100 * 864e5, now), '1h')
 })
+
+test('liquidation and TP1 in the same bar counts as liquidated (conservative, like stops)', () => {
+  const c = call({ leverage: 20, stop: 90, targets: [110] })
+  assert.equal(replay(c, bars([99.8, 100.2], [96.9, 111]), opts).liquidatedAtStated, true)
+})
+
+test('a fill after the horizon does not count: the call expired', () => {
+  const o = replay(call(), bars([101, 102], [101, 102], [101, 102], [99.5, 100.5], [104, 111]), { ...opts, horizonMs: 2 * M })
+  assert.equal(o.status, 'expired')
+  assert.equal(o.filledAt, null)
+})
