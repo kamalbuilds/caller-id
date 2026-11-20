@@ -15,6 +15,7 @@ function liquidationPrice(entry: number, leverage: number, maxLev: number, long:
 
 export function replay(call: Call, candles: Candle[], opts: ReplayOpts): Outcome {
   const postedAt = Date.parse(call.postedAt)
+  const deadline = postedAt + opts.horizonMs // entry may only fill strictly before this
   const bars = candles.filter((b) => b.t >= postedAt).sort((a, b) => a.t - b.t)
   const long = call.side === 'long'
   const entry = call.entry
@@ -47,6 +48,10 @@ export function replay(call: Call, candles: Candle[], opts: ReplayOpts): Outcome
   let tp1Seen = false
   for (const b of bars) {
     if (!filled) {
+      if (b.t >= deadline) {
+        o.status = 'expired' // horizon reached without a fill; later bars cannot fill it
+        return o
+      }
       if (fills(b)) {
         filled = true
         o.filledAt = b.t
@@ -58,7 +63,8 @@ export function replay(call: Call, candles: Candle[], opts: ReplayOpts): Outcome
       continue // the fill bar itself only fills
     }
     // Liquidation track: stop is ignored; only reaching TP1 ends it.
-    if (!tp1Seen && !touchesTp1(b) && touchesLiq(b)) o.liquidatedAtStated = true
+    // A bar touching both liq and TP1 counts as liquidated (conservative, like stops).
+    if (!tp1Seen && touchesLiq(b)) o.liquidatedAtStated = true
     if (o.closedAt === null) {
       if (touchesStop(b)) {
         // A bar touching both stop and TP1 counts as stop (conservative).
@@ -75,7 +81,7 @@ export function replay(call: Call, candles: Candle[], opts: ReplayOpts): Outcome
   }
 
   if (!filled) {
-    o.status = bars[bars.length - 1].t >= postedAt + opts.horizonMs ? 'expired' : 'pending'
+    o.status = bars[bars.length - 1].t >= deadline ? 'expired' : 'pending'
   }
   return o
 }
