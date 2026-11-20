@@ -1,0 +1,17 @@
+1. **Telegram Poll Tapper:** Show active polls from selected groups and cast a vote with one tap.
+2. **Telegram RSVP Glasses:** Review event details from a bot and RSVP by voice or ring.
+3. **Telegram Join Queue:** Let group admins approve or decline new member requests at a glance.
+4. **Telegram Shop Desk:** Review a bot’s pending orders and confirm or reject them with a tap.
+5. **Telegram Group Check-In:** Send a one-tap “I’m in” or “I’ll be late” to a chosen group event.
+6. **Wallet Sign-Off:** Read a testnet multisig proposal in plain language, then approve or reject it.
+7. **DeFi Safety Check:** Review a pending testnet transaction’s network, destination, and amount before confirming.
+8. **On-Call Runbook:** Acknowledge a Slack incident and step through its runbook one action at a time.
+9. **Release Gate:** Check a GitHub deployment status and approve or halt a release with a tap.
+10. **Field Checklist:** Open a Notion or Google checklist, dictate a note, and mark steps complete hands-free.
+11. **Document Sign-Off:** Review a pending Google Drive approval and accept or return it with a short voice note.
+12. **Live Caption Notes:** Turn speech picked up by the mic into private, glanceable captions and save a dictated note.
+13. **Travel Gate Card:** Show a traveler’s next flight gate and boarding time, with a tap to confirm a saved itinerary.
+14. **Transit Reroute:** Check a saved commute for service changes and choose a suggested alternate route by voice.
+15. **Hands-Free Cook Mode:** Follow a saved recipe step by step, start timers by voice, and advance with the ring.
+
+Skipped external validation of demand and SDK/API feasibility; integrations and access may need to be narrowed.

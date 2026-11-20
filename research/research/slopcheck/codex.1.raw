@@ -1,0 +1,17 @@
+1. **Telegram Signal Tap:** Select priority chats; surface only their new messages, dictate a reply, and send after a glasses or ring confirmation.
+2. **Channel-to-Action Digest:** Turn chosen Telegram channel posts into a short digest with voice actions to save, share, or open a follow-up.
+3. **Reply Guard:** Draft replies to selected Telegram chats from their recent context, then let the wearer edit by voice or approve with one tap.
+4. **Crypto Community Pulse:** Track questions and alerts from chosen Telegram crypto groups, then reply with a source-linked answer or saved snippet.
+5. **Next Meeting Brief:** Glance at the next calendar event, hear a short brief from connected notes, and dictate a task or follow-up.
+6. **Inbox in Thirty Seconds:** Read one prioritized email at a time and reply, archive, or create a task by voice with confirmation.
+7. **Meeting Move:** Ask to reschedule the next meeting, see the proposed time on the display, and confirm before the calendar changes.
+8. **Notes Answer:** Ask a short voice question and get a concise answer from connected notes, with a source title to verify it.
+9. **Telegram-to-Task Handoff:** Convert a selected message into a task with its sender and context, then confirm the task is saved.
+10. **Wallet Check and Send:** Read a connected wallet balance, prepare a testnet transfer by voice, and show the destination and amount for confirmation.
+11. **Odds Check:** Follow one chosen prediction market, glance at live odds, and place a testnet position only after a clear confirmation.
+12. **Position Guard:** Monitor one open paper-trading position and show a voice-confirmable reduce or close action when its chosen threshold is hit.
+13. **Trade Risk Check:** Before a paper order, speak the ticker and size; see estimated exposure and confirm or cancel with a tap.
+14. **Price Alert Reply:** Review a triggered stock or crypto price alert and dictate a note or paper-trade action without opening the phone.
+15. **Voice Inbox for Teams:** Read new messages from chosen Slack or Discord channels, dictate a reply, and confirm before sending.
+
+Skipped: market validation and source logging because the local research workflow could not write its run log. API access, STT latency, and SDK interaction limits still need verification.

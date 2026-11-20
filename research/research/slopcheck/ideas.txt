@@ -1,0 +1,5 @@
+IDEA 1: Position guard: your open Hyperliquid perps on G2 with liquidation distance; the glasses offer ONE ranked action (close half, stop to breakeven, add margin), tap executes on testnet through an agent key that cannot withdraw
+IDEA 2: Pay in the chat: when someone asks you for money in a Telegram chat, the glasses show who and how much; one tap sends it from your Gram wallet on testnet and replies in the chat with the receipt
+IDEA 3: Telegram triage: only the messages that need you, with three AI drafts written in your own voice from your past replies; scroll with the ring, tap to send, never dictate
+IDEA 4: Telegram call to trade: a trade call posted in a Telegram channel you follow becomes a pre-filled Hyperliquid testnet order card with your preset size and stop; one tap takes it
+IDEA 5: Polymarket while you watch: the live market for the game or debate in front of you shows its odds on the lens; say ten on yes and tap to place a paper bet

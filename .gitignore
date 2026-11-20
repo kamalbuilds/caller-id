@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.env.*
+research/repos/
+spikes/tme/*.html
+.progress/LEDGER.md
+*.ehpk

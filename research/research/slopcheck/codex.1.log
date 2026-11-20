@@ -1,0 +1,1056 @@
+Reading additional input from stdin...
+2026-11-20T05:57:13.082097Z ERROR codex_skills_extension::loader::host: skills scan reached its traversal limit (root: file:///Users/kamal/agent-config/agents-home/skills)
+2026-11-20T05:57:13.371647Z ERROR codex_core::session::session: failed to load skill /Users/kamal/agent-config/claude/skills/browser-harness-multi/SKILL.md: missing YAML frontmatter delimited by ---
+2026-11-20T05:57:13.371693Z ERROR codex_core::session::session: failed to load skill /Users/kamal/agent-config/claude/skills/har-platform-control/SKILL.md: missing YAML frontmatter delimited by ---
+2026-11-20T05:57:13.371698Z ERROR codex_core::session::session: failed to load skill /Users/kamal/agent-config/agents-home/skills/frontend-qa-testing/SKILL.md: missing YAML frontmatter delimited by ---
+OpenAI Codex v0.167.2
+--------
+workdir: /Users/kamal/Desktop/revenue/heads-up/research
+model: gpt-6-luna
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: high
+reasoning summaries: none
+session id: 01a1f787-c4eb-70f0-80a2-e68dacc23cc0
+--------
+user
+Heads Up: Even Realities Hackathon by TVM Ventures & Daos Hub. 7-day online, Nov 23-29 2026. $10k pool.
+Read a new Telegram message, check who you are meeting next, get a short answer from your AI. Even G2 puts a private display in everyday eyewear. Take the services people already use every day, starting with Telegram, and make them work on G2.
+A great G2 app shows one thing that matters, then lets you act on it in seconds: reply by voice, confirm with a tap on the glasses or the R1 ring. Read and write is judged first.
+Tracks: 01 Messaging & News (Telegram accounts/bots/channels/Mini Apps, Discord, Slack): new messages only from chats you pick; digest of Telegram channels and crypto communities; reply by voice or approve an AI-drafted reply.
+02 Crypto & DeFi (Gram Wallet, Polymarket, Hyperliquid, Trust Wallet): check wallet balance, live odds or open position; place a testnet bet or order by voice and confirm with one tap.
+03 Exchanges & Stocks (Binance, OKX, Bybit, Coinbase, Interactive Brokers): follow PnL, positions and price alerts during a trading session; confirm quick actions like "Move $500 from spot to margin? Yes / No".
+04 AI Assistants & Work (Claude, ChatGPT, OpenRouter, Notion, Google Workspace): short brief before next meeting; clear inbox in 30 seconds; answer from your notes; reply to email, add task, move meeting by voice.
+Special prize: Best Telegram integration, any track.
+Hardware: monochrome green 576x288, mic, touch on glasses, R1 ring, no camera, no speaker. Web app in WebView, Even Hub SDK. One app on screen at a time; no notifications from other apps; bring your own STT; backend required.
+Judging: Usefulness on G2 30%, Read and write 25%, Technical execution 20%, UX for display and voice 15%, Business potential and safety 10%. Demos use testnet, paper trading or read-only.
+Give 15 app ideas, one line each, numbered. No preamble.
+2026-11-20T05:57:13.800652Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: "Bearer resource_metadata=\"https://mcp.higgsfield.ai/.well-known/oauth-protected-resource/mcp\", scope=\"openid email offline_access\"" })
+2026-11-20T05:57:14.042583Z ERROR codex_skills_extension::loader::host: skills scan reached its traversal limit (root: file:///Users/kamal/agent-config/agents-home/skills)
+2026-11-20T05:57:14.651473Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: "Bearer resource_metadata=\"https://agent.tinyfish.ai/.well-known/oauth-protected-resource/mcp\"" })
+warning: Exceeded skills context budget. All skill descriptions were removed and 703 additional skills were not included in the model-visible skills list.
+hook: SessionStart
+hook: SessionStart
+hook: SessionStart
+hook: SessionStart
+hook: SessionStart
+hook: SessionStart
+hook: SessionStart
+hook: SessionStart
+hook: SessionStart Completed
+hook: SessionStart Completed
+hook: SessionStart Completed
+hook: SessionStart Completed
+hook: SessionStart Completed
+hook: SessionStart Completed
+hook: SessionStart Completed
+hook: SessionStart Completed
+hook: UserPromptSubmit
+hook: UserPromptSubmit
+hook: UserPromptSubmit
+hook: UserPromptSubmit
+hook: UserPromptSubmit
+hook: UserPromptSubmit
+hook: UserPromptSubmit Completed
+hook: UserPromptSubmit Completed
+hook: UserPromptSubmit Completed
+hook: UserPromptSubmit Completed
+hook: UserPromptSubmit Completed
+hook: UserPromptSubmit Completed
+codex
+I’m checking the hackathon rules and the local research workflow, then I’ll give you 15 one-line concepts.
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+exec
+/bin/zsh -lc 'cat ~/.config/agent-rules/reasoning-process.md ~/.config/agent-rules/product-judgment-hackathon.md ~/.config/agent-rules/building/idea-to-build-pipeline.md ~/.config/agent-rules/deep-research.md ~/.agents/skills/deep-research/SKILL.md ~/.config/agent-rules/tools/research-tooling.md' in /Users/kamal/Desktop/revenue/heads-up/research
+ succeeded in 411ms:
+# Reasoning Process (GLOBAL HARD DEFAULT)
+
+**Scope:** All agents on this machine (Claude Code, Codex, Pi, Cursor, Gemini, OpenCode, Grok, and any other).
+**Status:** HARD DEFAULT. Applies to every non-trivial task, especially research, architecture, tooling, and "should we use X" questions.
+**Why:** The common failure is not a missing tool. It is answering the wrong question, anchoring on a user-supplied link, and confirming installation instead of function.
+
+## 1. Objective before options
+
+Before evaluating any tool, model, library, or link, write the real objective in one line: the user outcome, not the named artifact.
+
+- Wrong: "Can Colibri run Kimi K3 on the mini?"
+- Right: "What is the best way to use a 16GB mini to speed up agents and protect the MacBook?"
+
+A named product in the request is a candidate, never the goal. If you cannot state the objective independent of the named artifact, you are not ready to research.
+
+## 2. Blank-seed before user links
+
+Generate your own candidate solutions first, from the objective. Then place the user's link into that ranking as one option.
+
+- User links and named projects are validation seeds, not the research map.
+- Never let a single provided link define the solution space.
+- Evaluate at least a few independent alternatives before endorsing the named one.
+- Say plainly when the user's suggested path is not the best one, and why.
+
+## 3. Verify function, not existence
+
+"Installed" is not "works." "Version prints" is not "configured." "Endpoint exists" is not "authenticated." "Exit 0" is not "did the thing."
+
+Before claiming something works, exercise the real path and check the real output:
+
+- Ran the actual operation, not `--version` or `--help`.
+- Checked auth/config state, not just that a binary resolves.
+- Read the output and confirmed the expected effect and state change.
+- Distinguished Observed vs Reported vs Assumed. Never upgrade Assumed to Observed.
+
+If a prior claim in the same session turns out unverified, correct it out loud immediately.
+
+## 4. Kill list before building
+
+Before committing build time, write what you are NOT doing and why. Reject options that fail on a hard constraint (memory, disk, license, latency, security, auth) before deeper work. State the disqualifying number, not a vibe.
+
+## 5. Anchor check and course correction
+
+Watch for anchoring: repeatedly refining one user-supplied path, adding steps to make a losing option "work," or narrowing to the named artifact. When caught anchoring, or when the user says you are only following their suggestions:
+
+1. Acknowledge directly, no defense.
+2. State the real objective (rule 1).
+3. Regenerate independent options (rule 2).
+4. Write the kill list (rule 4).
+5. Continue; do not stop to ask permission to think correctly.
+
+## 6. Match effort to stakes
+
+Trivial lookups do not need this overhead. Anything that costs real build time, money, hardware, security exposure, or an architecture decision does. For strategic research, defer to `~/.config/agent-rules/deep-research.md` for source quotas; this rule governs the thinking order that sits above it.
+
+## Instant-fail patterns
+
+- Evaluating only the artifact the user named.
+- "Can X do Y?" without first asking "what is the best way to get Y?"
+- Claiming success from install, version, help text, or exit code alone.
+- Following a link into implementation before ranking alternatives.
+- Defending an anchored path instead of resetting when challenged.
+# Product Judgment and Hackathon Winning Rule
+
+This is a global rule for all agents. 
+It exists because building technically valid products that nobody wants is a waste of user time, tokens, money, and emotional energy.
+
+## Core rule
+
+**Do not build dumb products.**
+
+Before writing product code, especially for hackathons, grants, bounties, demos, consumer apps, trading tools, or AI agents, the agent must prove the product has a real user loop and a judge-visible winning wedge.
+
+If the product would get no users, do not build it as specified. Stop, critique it, and reshape it into something people would actually use.
+
+For hackathons, grants and bounties, `hackathon-win-conditions.md` runs **first** and
+outranks this file. It converts the questions below into four numeric gates: read the
+scoreboard, own an asset, name an off-platform buyer, ship one entry deep. A confident
+answer to every question here still loses if those four are unfilled.
+
+## Mandatory product gate before coding
+
+For every new product, major feature, or hackathon track, answer these before implementation:
+
+1. Who is the exact user?
+2. What painful or exciting moment makes them open it?
+3. What action do they take in under 10 seconds?
+4. Why do they come back tomorrow or next match?
+5. Why do they invite someone else?
+6. What is the proof artifact a judge can verify in under 90 seconds?
+7. What is the one primitive or technical edge that competitors cannot easily copy?
+8. What would make this lose, and how are we avoiding that?
+
+If any answer is weak, do not code yet. Redesign the loop.
+
+## Hackathon-specific rules
+
+Hackathon projects are judged on proof, clarity, novelty, and demo impact. 
+Do not submit dashboards, wrappers, or passive feeds unless the track explicitly rewards them and there is a sharp wedge.
+
+Winning products usually have:
+
+- one narrow user
+- one repeated action
+- one viral or retention loop
+- one technical primitive used deeply
+- one wow moment in the demo
+- one proof artifact with real data, transaction, receipt, or verifiable output
+
+Losing products usually have:
+
+- broad dashboards
+- passive notifications
+- generic AI summaries
+- fake or replay data presented as live
+- market maps with no action
+- pretty pages with no reason to return
+- endpoint-only demos with no user state before and after
+- docs that claim more than code proves
+
+## Consumer product rule
+
+For consumer, fan, social, mobile, or viral apps, never stop at information display.
+
+A consumer app needs at least one of:
+
+- prediction
+- competition
+- streaks
+- leaderboard
+- social sharing
+- group rooms
+- creator or captain status
+- timed rounds
+- personal score
+- rewards or unlocks
+- push or haptic moment tied to real events
+
+Ask: why would a group chat use this during the live moment?
+
+If there is no answer, rebuild the concept.
+
+## Prediction, trading, and market rule
+
+For prediction markets, settlement, trading agents, and financial-style tools:
+
+- Never pretend replay is live.
+- Never imply profit without a measured backtest or live execution proof.
+- Show user state before and after: positions, balances, calls, orders, settlement, payouts, or leaderboard.
+- Every resolution must cite the real data source, sequence, proof, transaction, or API response.
+- If live data is unavailable, label it as historical backtest or deterministic replay, and explain what switches to live.
+
+## Proof-first implementation rule
+
+Before polishing UI, make the core proof path work:
+
+1. real API call or real chain call
+2. real user action
+3. real state change
+4. real verification output
+5. reproducible command or browser flow
+
+Only after that should the agent improve visuals.
+
+## Anti-waste rule
+
+If a feature does not improve user retention, virality, proof, or judging clarity, do not build it.
+
+If a user says the product is dumb, do not defend it. Treat the criticism as correct until the product loop proves otherwise. Write a kill list, remove weak paths, and rebuild around a stronger loop.
+
+## Required reset behavior after bad product judgment
+
+When the user calls out dumb product decisions, the agent must:
+
+1. Acknowledge directly without excuses.
+2. Identify the weak decisions specifically.
+3. Create or update a kill list.
+4. Stop adding cosmetic code.
+5. Rebuild the demo-critical user loop first.
+6. Verify with real data or real execution.
+7. Commit only after the stronger path works.
+
+## Required output before major builds
+
+Before a major implementation, provide a short product decision note:
+
+- Chosen wedge:
+- User loop:
+- Return trigger:
+- Share trigger:
+- Proof artifact:
+- Why this can win:
+- What we are refusing to build:
+
+Then implement.
+# Idea to build: the pipeline
+
+How to get from "we want to build something for X" to "this specific thing, and here is the measured
+proof it works" without burning the budget on a product nobody wanted.
+
+Written from Monad Metropolis, 2026-09-20. Nine research agents and four chain spikes over one
+session. **Six of eight candidate ideas were killed before a line of product code was written**, and
+every kill was a number, not an opinion. The two that survived were the two nobody generated from a
+spec sheet.
+
+This sits between `hackathon-win-conditions.md` (is it worth building) and
+`spike-the-core-mechanism.md` (is it possible). It is the machine that produces the candidates those
+two gates then judge.
+
+---
+
+## The finding that orders everything else
+
+Across one full session, sorted by outcome:
+
+| Where the idea came from | Fate |
+|---|---|
+| A chain primitive, a spec sheet, a capability we thought was unique | **All died on measurement.** Four for four. |
+| A named community with an observable, quantified pain | **Both survived every kill pass untouched.** |
+
+The primitive-derived ideas died like this: an inclusion-futures market (longest congestion window in
+the chain's entire history was 4.8 seconds, and the substitute cost $0.0011), reorg insurance (688
+non-finalized blocks out of 62,829,834, so expected loss was $0.011 per $1,000 underwritten), a
+randomness beacon (the incumbent was live with 349,977 lifetime requests), and a per-block price
+oracle (the real cost was ~$1,400/day against a claim of "cents").
+
+Every one of those felt clever. None had a buyer.
+
+**So: start from the buyer, not from the chip.** A capability is a constraint on what you can build,
+never a reason to build it. When an idea's first sentence is a technology, restart the sentence with
+a person.
+
+---
+
+## Stage 0: Harvest the host's asks before any idea
+
+Run the `signal-harvest` skill (`xsignals init/run/prompt/verify`, rule `research/signal-harvest.md`)
+on the host team's X accounts, devrel replies and the judges. Stage 4 generates from `signals.md`
+"Repeated asks" first. Stage 6 needs `Ask it answers: <URL>` per entry and `xsignals gate` exit 0.
+Metropolis 2026-09 built four products before reading @monad_dev; all four were killed.
+
+## Stage 0b: Inventory the unfair adjacency before generating
+
+Winners do not brainstorm from the brief. They extend something they already live inside, then
+reframe it in the brief's language. Build with Gemini XPRIZE (2026-09, 26,435 registrants, 25
+prizes, results on gxp.moonshots.com): of the finalists and winners forensically checked, the
+product was new but the founder's domain was years old in most of them. Polyfork (finalist) came
+from a founder with seven years of Unity/XR/three.js repos and five prior hackathon wins. TICIAN
+Cierre (finalist) came from a founder already running Mexican tax-tech. Ability Bazaar (runner-up)
+came from a 20-year disability-nonprofit founder. Enamel (runner-up) is a dentist's software for
+their own clinic. C2x (category winner) sits on the founder's own housing IP from 2022.
+
+Before Stage 4 generates anything, write `docs/ADJACENCY.md`, each line a URL or a number:
+
+- Products we already ship, with their real user count (Ava, KhanaCheck, anything live).
+- Data, pipelines, audiences or accounts we hold that an outsider cannot get in 90 days.
+- Domains where one of us has done the job the buyer does, not just built for it.
+- A dated external trigger ("why now") for each: Polyfork cited Tencent WorldClaw, published
+  2026-08-06, as the reason prompt-to-world needs parametric assets.
+
+Stage 4 generates from `ADJACENCY.md` x `signals.md` first. A candidate that touches neither is
+generated last and killed first.
+
+## Stage 1: Read the system of record, not the marketing page
+
+The brief a competition or client publishes publicly is a summary. The real one is behind the login,
+in the API, or in the source.
+
+At Metropolis the marketing page listed 3 example ideas per track. The authenticated portal listed
+8-12 per track plus a 282-row resource catalog, **and the scoring rubric with exact weights**. The
+public page never mentioned the rubric at all. Teams reading only the public page were optimising
+blind.
+
+Tactics that generalise:
+
+- If a page stalls client-side, fetch the server payload. Next.js: `fetch(path, {headers:{RSC:'1'}})`
+  returns the dehydrated query cache with every field. This single trick recovered the full catalog
+  after two agents had already bounced off the login wall.
+- Query the API, not the UI. `GET /api/v1/project` returning a single object keyed to one team id
+  settled an entry-cap question that no published rules document answered.
+- Read source over README. A package's README describes intent; `gh search code` and the actual
+  tarball describe behaviour. One vendor's README implied hardware-backed keys; their own
+  `security-model.mdx` said "produces software keys and not hardware-backed ones."
+- **Never conclude "logged out" from the root URL.** A site with a valid session still renders the
+  sign-in wall at `/`. Check a post-login route (`/dashboard`, `/account`, `/app`) before deciding a
+  wall is a wall. This cost a full session here: an agent checked `/`, reported the profile signed
+  out, and that wrong fact was repeated across several turns and written to memory before the
+  profile turned out to be holding a live session all along.
+- **Results pages block readers.** On 2026-09-26 Devpost and xprize.org returned HTTP 402 to
+  r.jina.ai and 403 to curl. `bhn deepsurge open <url>` then `bhn deepsurge text` read both.
+  Two research agents reported Polyfork as "category 1st" and "Top 100 only"; the organiser's
+  results page said FINALIST. Resolve winner status from the organiser's page, never an agent.
+- **A multi-tab browser profile has a selected tab.** Evaluate on the tab you mean, not the one a
+  process listing prints: list tabs, select by id, then read.
+
+**Extract three things before generating a single idea:** the scoreboard (who won before, what they
+own, their public usage number), the rubric (what is actually scored, and with what weight), and the
+brief's own example list.
+
+## Stage 2: The brief's examples are a blacklist
+
+Whatever the organiser or client lists as example ideas, every competitor reads it too. Building one
+is choosing to be compared on execution against a field doing the same thing, on the axis that is
+usually weighted lowest.
+
+At Metropolis, three of four ideas in my first slate turned out to be near-verbatim restatements of
+the brief's own bullets. A hostile critic caught it in one pass. The fix is mechanical: list the
+brief's examples, mark them blacklisted, and generate against the gaps between them.
+
+Caveat that matters: a blacklisted idea is not forbidden, it is **unpriced**. If the rubric weights
+originality at 15% and market-readiness at 25%, a brief-shaped idea with a real named user beats a
+novel idea with none. Know the weights before you decide how much novelty to buy.
+
+## Stage 3: Fan out research on independent axes, in parallel
+
+One agent per axis, all launched together, each returning a compressed report rather than a
+transcript. The axes that earned their tokens:
+
+1. **Ground truth on the platform.** Measured, not documented. Every published figure re-read from
+   the source of record.
+2. **Prior art and the scoreboard.** Past winners by name, what asset each owns, its usage number
+   today. Include the dead ones; a category where 14 of 16 winners died is telling you something.
+   For every winner run `winner-forensics --window <start> <end> --domain <d> --repo <o/r> --user <gh>`:
+   it reads RDAP registration, the first Wayback capture and commit dates, and prints
+   WINDOW-BUILT or PRE-EXISTING. Then read the founder's Devpost profile and site in `deepsurge`
+   for prior wins and domain years. The question is not "what did they build" but "what did
+   they already have that we do not", because that is what the scoreboard actually rewards.
+3. **Economics.** Prize structure, bounty mechanics, what is cash versus credits, what is a split.
+4. **The technical frontier** for the specific domain, with standards status checked against the spec
+   text rather than press coverage.
+5. **Live social.** What is being built right now, and what the judges or buyers have said they want,
+   quoted verbatim.
+
+Rules for every research agent:
+
+- **Delegate the fetching.** A bare full-page fetch floods the orchestrator's context with nav and
+  link lists. The subagent eats the dump; you get the conclusion.
+- **Demand a blind-spots section.** Every agent, every time. The ones today surfaced sample sizes
+  (n=4, 79 heights, 0.154% of the chain) that changed how much weight each claim could carry.
+- **Report conflicts, never silently reconcile them.** Two agents read the same source and returned
+  $1.038B and $2.22B for the same metric. The correct output is both numbers and which is better
+  evidenced, not a quiet average.
+- Expect agents to correct themselves and each other. One returned a follow-up retracting three of
+  its own claims. That is the system working.
+
+## Stage 4: Generate against the gaps, then kill hard
+
+Generate more candidates than you need. Then run an explicitly **hostile** pass whose job is to kill,
+where "this looks promising" counts as a failed report.
+
+The kill pass must answer, per candidate:
+
+- **The kill shot.** The single strongest reason the actual judge or buyer scores this low.
+- **The generic test.** Would any competent team produce roughly this from the same brief without
+  thinking about the content? If yes, it is generic and needs a rebuild, not a tune.
+- **Prior art, everywhere, with a usage number.** Not just your platform. Today this found that a
+  funded team had already built one candidate's exact mechanism and switched it off (RPC 502,
+  explorer DNS gone), and that another candidate's core claim was refuted by a published ICML
+  benchmark I had asserted did not exist.
+- **Demo risk.** What is on screen on the deadline with zero users? Anything rendering an empty table
+  or an empty order book is close to fatal.
+- **The one change** that would make it genuinely novel rather than competent.
+
+Then apply the gates from `hackathon-win-conditions.md`: owned asset, off-platform buyer, the verb,
+executes-not-observes.
+
+**Record the kills.** Write a `KILLED-IDEAS.md` with the measurement that killed each one. Without
+it, a dead idea gets re-proposed a week later by someone who wasn't in the room, and re-killing it
+costs the same research again.
+
+## Stage 5: Spike before you build
+
+Full protocol in `spike-the-core-mechanism.md`. Name the one mechanism the product cannot live
+without and run the smallest program that proves it against the real system, negative case included.
+
+Today this refuted the headline claim behind three separate candidates on day one. The measured
+number was 26x where the pitch said 100-1000x, and on the specific path the product needed, the
+"advantage" was 0.46x, meaning **worse than the chain we were claiming to beat**. Saying that
+out loud to a judge would have been falsified live in one call.
+
+Spikes are throwaway, never the submission, and they never hold a secret.
+
+## Stage 6: Win-conditions, then code
+
+`docs/WIN-CONDITIONS.md`, every line a number, a name or a URL. If the buyer line cannot be filled
+with a real person's name, the idea is not ready and no amount of building fixes it. That line is
+where both prior zero-win events actually failed.
+
+---
+
+## Calibration: what a finalist submission carries (Polyfork, Build with Gemini XPRIZE)
+
+The brief asked teams to launch a real business on Gemini and generate revenue inside a 90-day
+window (2026-05-19 to 2026-08-17). Polyfork is a store of parametric 3D assets, each one a small
+program with knobs rather than a frozen mesh. Measured by `winner-forensics`: domain registered
+2026-07-26, first connector commit 2026-08-02, 87 of 88 commits inside the window. So it was built
+in the last three weeks, by someone who had been building next to it for seven years.
+
+What the Devpost story carries, and ours usually do not:
+
+- **Arm's-length money before the deadline.** First sale on launch day, 16 days before submission.
+  54 paying customers, 43 of 100 lifetime seats, "related-party revenue is zero" stated outright.
+  Self-reported; nobody outside the team has checked it against Stripe.
+- **Sponsor tech as the operating core, not a feature.** Gemini writes briefs and reference art,
+  a second agent builds, a harness measures the real GLB, a fresh-session judge rejects about
+  two thirds. The rubric scored "AI-native operations"; the story reads as that criterion.
+- **Failures disclosed with numbers.** A Stripe account migration split the revenue trail; judge
+  agents rubber-stamped until moved to fresh sessions. Disclosure buys credibility for every
+  other number.
+- **Surfaces agents can use.** `/llms.txt`, a public REST API and an MCP server. Third-party
+  repos (`malDuffin/slicer`, `sikaar/EcoSimStem`) call it, which a judge can check.
+- **Shipped polish on a side artifact.** The Unity connector has 27 tags in 14 days, CI on
+  packaging, and a changelog that root-causes a production incident with a load test.
+- **One sentence that reframes the category:** "you stop downloading it and you install it."
+
+Stage 6 consequence: for any event that scores traction, `Live by` means an outside user has paid
+or used it at least 14 days before the deadline, and the story names what went wrong.
+
+## Calibration: the headline number that was a farming loop
+
+The sharpest single example the session produced, because it demonstrates three principles at once.
+
+A platform surface advertised 66 services and 2,241 paid endpoints, settled per call, with live HTTP
+402 challenges that were verified by hand. It looked like a real market with an obvious missing
+piece: no quality or reputation signal, on a chain that already had a reputation registry deployed
+and unused. The organisation's own wishlist even named "agent reputation layers".
+
+Every part of that was checkable, so it got checked before it got built.
+
+- **Lifetime settlement across both payment gateways: 13 payments, $0.32, 4 distinct payers.** The
+  gateway serving 52 of the 66 services had transaction nonce 0 and zero balance. An account at
+  nonce 0 has never signed anything, so it cannot have moved funds out; a zero balance therefore
+  proves it never received any. Fifty-two services, zero sales, ever.
+- **The supporting statistic was a farming loop.** A settlement contract genuinely carrying 12.7% of
+  all chain transactions, 3.3M lifetime, had been cited repeatedly as proof of a live agent economy.
+  Decoding 5,000 consecutive transactions: 100% to one recipient, 100% at $0.0001, from 87 rotating
+  payers. One address farming itself. The marketplace's share of that traffic was 0.0004%.
+- **The registry looked alive and was not.** 9,188 feedback events total, which reads as healthy
+  until you bucket by month: 9,014 in the launch month, then single and double digits for seven
+  months. 98% of all activity in month one.
+
+Three lessons, in order of how often they bite:
+
+1. **A big number is not a market.** Decode what the transactions actually are before treating volume
+   as demand. Aggregate counts hide single-actor loops.
+2. **A gap is not an opportunity.** The missing reputation layer was real. Nobody wanted it, because
+   the search cost it would have arbitraged was already zero.
+3. **Prove the zero.** Every empty result here was backed by running the identical query shape
+   against something known to be busy (1,000 logs, 5,000 rows) and by a second method that bypassed
+   the indexer. An unproven zero is indistinguishable from a broken query.
+
+## Anti-patterns this pipeline exists to prevent
+
+- **Falling in love with a capability.** Four ideas died of this in one session.
+- **Reading the summary and skipping the source.** The rubric was behind a login.
+- **Building the brief's own bullet.** Three of four, caught by a critic and not by me.
+- **Trusting a doc's number.** A fee was 3.5x the documented value; a "fixed" parameter had 18
+  distinct historical values.
+- **Letting a green exit code stand in for a result.** A delegated coding run returned exit 0 while
+  saying, in its own output, that it had done nothing.
+- **Accepting a check that cannot fail.** If a scan returns zero, run the identical query against
+  something known to be busy before reporting the zero.
+
+## Running it
+
+Roughly one session for stages 1 to 4 with parallel agents, plus a few hours for stage 5 spikes.
+The cost is real. It is smaller than three weeks building the wrong thing, which is the alternative
+this replaces and which has a two-for-two failure record on this machine.
+
+Skill: `idea-to-build`. Related: `hackathon-win-conditions.md`, `spike-the-core-mechanism.md`,
+`core/checks-that-can-fail.md`, `core/evidence-hierarchy.md`, `research/deep-research.md`.
+# Deep research discovery graph (mandatory global default)
+
+Canonical skill: `~/.agents/skills/deep-research/SKILL.md`
+
+Automatically invoke the deep-research skill for any strategic research that influences what
+to build, buy, fund, submit, architect, or recommend. This includes product/hackathon/grant
+ideation, "what should we build", competitive landscapes, ecosystem maps, architecture,
+novel feature discovery, market opportunities, and recommendations with substantial cost.
+The user does not need to say "deep research".
+
+Hard rules:
+
+1. Deep-research is the orchestrator. Agent-reach is only one fetch lane.
+2. Start with independent blank seeds. User links and named projects are validation only.
+3. For strategic work, use at least three independent research agents when subagents exist:
+   official/ecosystem, GitHub/implementation, demand/community, plus academic/evidence when possible.
+4. Minimum strategic bar: 30 full-text URLs, 3 official, 3 GitHub repos deeply inspected,
+   3 papers/reports, 3 Substack/blog/newsletter sources, 2 social/community platforms,
+   and 2 transcripts when relevant.
+5. Search snippets do not count. Read full pages, READMEs/code, papers, threads, and transcripts.
+6. Map direct competitors, adjacent solutions, abandoned attempts, reusable infrastructure,
+   licenses, and the unfilled wedge.
+7. After shortlisting ideas, run an official-criteria judge and an adversarial product killer.
+8. Write a complete tool/query/URL/failure log under `docs/` or `~/Documents/DeepResearch/`.
+9. If a backend is broken, route around it. Do not use one missing source as permission to stop.
+10. Never claim novelty from GitHub stars or search snippets without inspecting the actual product/code.
+    Stars measure a README's reach. Pull commit and contributor counts too: 1,536 stars over
+    2 commits by 1 author was a Markdown prompt pack that read exactly like a competitor.
+10b. Search the competitor's vocabulary, not your own. Sweep at least four framings of the same
+    problem: your domain's words, the enterprise/governance words, the adjacent-industry words,
+    and the name of the property itself. Four passes framed as "agent + DeFi + wallet" missed
+    three projects above 2,700 stars solving the same problem without ever saying "wallet".
+    If an unfamiliar category returns thousands of stars, you were searching your own beliefs.
+    See `~/.config/agent-rules/competitive-moat-verification.md`.
+11. Product research must cross discovery, critique, pain, technical, traction, money, and
+    failure evidence. Use `dr` for the zero-auth lanes. Product Hunt, agent-reach, or
+    `last30days` alone never meets the bar.
+
+Product build/improvement recommendations also require: 2 launch platforms, 5 relevant
+products, 2 complete HN/Reddit threads, 20 reviews/comments across 2 sources, 3 GitHub
+repos inspected beyond README, 2 dated traction signals, 1 money/hiring signal, and 2
+abandoned or failed approaches. Missing paid data must be marked unknown, not estimated.
+
+For a narrow deep question, follow the skill's smaller 20-source bar. Simple factual lookups do
+not require the full workflow.
+---
+name: deep-research
+description: >
+  Mandatory multi-agent discovery orchestrator for any strategic research that can
+  influence what to build, buy, fund, submit, architect, or recommend. Auto-trigger
+  for product ideation, hackathons, grants, startup ideas, competitive landscapes,
+  architecture choices, ecosystem mapping, market opportunities, technical strategy,
+  novel feature discovery, and "what should we build" even when the user never says
+  "deep research". Run above agent-reach: combine independent official sources,
+  GitHub/code, papers/arXiv, Substack/blogs, social/community discussions, video or
+  podcast transcripts, Product Hunt and launch-board intelligence, market/review data,
+  and multiple specialized research agents.
+  User-provided links and named projects are validation seeds, never the research map.
+---
+
+# Deep research discovery graph
+
+This skill is the research orchestrator. `agent-reach`, web search, `last30days`,
+Substack, GitHub tools, arXiv tools, and video transcript tools are fetch lanes inside
+this workflow. No single fetch tool is a substitute for the discovery graph.
+
+For product research, use the installed `dr` dispatcher. It covers the evidence lanes
+that generic web search misses:
+
+```bash
+dr discover "problem or category"       # PH, BetaList, Indie Hackers, Show HN
+dr showhn "category"                    # launches with HN story IDs
+dr hncomments <story-id>                # critical technical discussion
+dr reddit "competitor alternative" SaaS # switching language and pain
+dr negative <g2-product-slug>           # low-score G2 reviews
+dr trustpilot <competitor-domain>        # long-term user complaints
+dr gh "open source <core feature>"      # reusable code and abandoned attempts
+dr trends US                            # current breakout demand terms
+dr google-ai "research question" qa     # Google AI Mode answer + citations via bh-multi
+dr wellfound <company-slug>              # team, jobs, and funding signals
+```
+
+`agent-reach` and `last30days` remain fetch lanes for broad web, X, Reddit, video,
+and recent discourse. `dr google-ai` is a synthesis lane, not independent evidence:
+open and verify its cited pages before using its claims. No single lane replaces
+cross-source validation.
+
+For product discovery, use the installed `phunt` lane before generic search:
+
+```bash
+phunt leaderboard                  # today's Product Hunt product slugs
+phunt leaderboard 2026/7/23        # historical daily launch set
+phunt find "workflow automation"   # compact matching product slugs
+phunt search "workflow automation" # Product Hunt search page as markdown
+phunt topic artificial-intelligence
+phunt product <slug-or-url>         # full product page, including launch history/comments
+phunt showhn "workflow automation"  # adjacent Show HN launches as JSON
+```
+
+Product Hunt GraphQL requires OAuth. `phunt` defaults to Product Hunt pages through
+Jina Reader, needs no credentials, and supports `phunt api '<query>'` when
+`PRODUCTHUNT_TOKEN` is available. Never commit or print that token.
+
+## Trigger boundary
+
+Use this skill automatically for:
+
+- product, startup, hackathon, grant, bounty, or feature ideation
+- "what should we build", "find a problem", "make it novel", or "find whitespace"
+- competitive landscape, ecosystem map, market opportunity, or architecture strategy
+- recommendations that can consume substantial build time, money, or reputation
+- research needed before implementing a new project or major feature
+- investigation involving three or more source types or independent claims
+- any request for deep, exhaustive, autonomous, innovative, or ground-up research
+
+Do not invoke the full workflow for a simple fact lookup, one-page summary, translation,
+or a narrow question whose answer has one authoritative source.
+
+## Orchestration boundary
+
+- Load this skill before `agent-reach` on broad or strategic research.
+- Use `agent-reach` only to fetch specific platforms or pages.
+- Never announce "using agent-reach" as if that is the research method.
+- Never finish because one search engine, one aggregator, or one subagent returned data.
+- Search snippets do not count as read sources. Open and read the full page, README,
+  paper abstract/body, transcript, or discussion thread.
+
+## Research team (mandatory when subagents are available)
+
+Before delegating, identify the immediate blocking question and handle it locally. Then
+spawn at least three independent, non-duplicative research lanes for strategic work:
+
+1. **Official and ecosystem lane**
+   - first-party docs, rules, changelogs, leadership theses, roadmaps, standards
+2. **GitHub and implementation lane**
+   - semantic repo/code searches, active and stale competitors, licenses, reusable infra
+3. **Demand and community lane**
+   - Reddit, Hacker News, X, reviews, forums, YouTube, podcasts, complaints, willingness to pay
+4. **Academic and evidence lane** (use when a fourth lane is possible)
+   - arXiv, peer-reviewed papers, benchmarks, public datasets, industry studies
+
+Rules:
+
+- Give each agent independent blank-seed queries and a disjoint question.
+- Do not send user-provided links as the map. Agents may validate them after independent ranking.
+- Do not duplicate the main agent's immediate task.
+- Keep working locally while agents run.
+- For shortlisted product ideas, run at least two independent adversarial reviewers:
+  one official-criteria scorer and one product/competitor killer.
+- If subagents are unavailable, execute the same lanes sequentially and disclose the lost parallelism.
+
+## Evidence bars
+
+### Strategic build, product, hackathon, or investment research
+
+Do not recommend a direction until all applicable quotas are met:
+
+| Lane | Minimum evidence |
+|---|---:|
+| Full-text URLs read | 30 distinct sources |
+| First-party/official | 3 sources |
+| GitHub | 3 relevant repos deeply inspected (README plus code/docs where useful) |
+| Papers/research | 3 papers, benchmarks, datasets, or credible research reports |
+| Long-form | 3 blogs, newsletters, or Substack posts |
+| Social/community | 2 platforms among Reddit, HN, X, forums, store reviews |
+| Video/audio | 2 transcripts when talks, demos, or founder sessions are relevant |
+| Competitors | direct, adjacent, abandoned attempts, and reusable infrastructure mapped |
+| Log | every query, tool, URL, failure, and artifact path recorded |
+
+### Narrow deep question
+
+Minimum: 20 full-text sources, 2 first-party sources, 1 GitHub dig, 1 paper or
+credible study, 2 social/community platforms, 1 long-form source, and a URL log.
+
+If a lane is genuinely irrelevant, state why in the research log. If a tool is broken,
+route around it. Missing one backend is not permission to skip the source category.
+
+## Discovery procedure
+
+### 1. Frame the decision
+
+Capture:
+
+- exact decision the research must support
+- exact user or buyer
+- deadline and eligibility constraints
+- proof needed to distinguish a real result from a plausible story
+- kill criteria that would invalidate a direction
+
+### 2. Start with blank seeds
+
+Generate 6 to 12 queries without user-named vendors/projects. Vary:
+
+- user problem and job-to-be-done
+- product synonyms and adjacent categories
+- technical primitive and standards
+- complaints, alternatives, failures, and workarounds
+- willingness-to-pay and operational urgency
+- academic terminology and benchmark names
+
+User URLs and named projects enter only after independent ranking.
+
+### 3. Run the source matrix
+
+- **Official**: rules, docs, first-party blogs, roadmaps, changelogs, APIs
+- **Web**: independent reporting, analyst writeups, specialist blogs
+- **Long-form**: Substack/newsletters and practitioner essays, not optional for AI/startup/build research
+- **GitHub**: 6 to 10 semantic angles; inspect active leaders, stale attempts, and code-level integrations
+- **Papers**: search academic terms; read abstracts/methods/limitations and relevant benchmarks
+- **Community**: Reddit/HN/X/forums/reviews; capture exact workflows, objections, and engagement
+- **Video/audio**: fetch full transcripts for keynotes, demos, founder sessions, and technical talks
+- **Market/review data**: pricing, store reviews, public metrics, jobs, procurement, or usage data when relevant
+
+### Product and launch intelligence lane
+
+For product building, competitor discovery, feature roadmaps, or launch planning:
+
+1. Run independent category, job-to-be-done, and pain-point queries through `phunt search`
+   and `phunt topic`. Do not begin with user-named products.
+2. Inspect at least two relevant daily launch cohorts with `phunt leaderboard`, then open
+   promising products with `phunt product`.
+3. Cross-check launches in `phunt showhn`, BetaList, Indie Hackers, Uneed, Dev Hunt,
+   Peerlist, Fazier, Microlaunch, G2, Capterra, and AlternativeTo when accessible.
+4. Treat upvotes, comments, rankings, revenue claims, traffic estimates, and funding as
+   signals, not proof. Record source and capture date for every metric.
+5. Build a launch radar table with:
+   - product, launch date, category, exact user, and job-to-be-done
+   - positioning, pricing, primary action, retention loop, and distribution channel
+   - visible traction signals and their limitations
+   - recurring praise, complaints, missing features, and abandoned alternatives
+6. Promote a pattern only when it appears across at least two independent platforms.
+   Product Hunt alone never proves demand, retention, revenue, or whitespace.
+
+Use paid data providers such as Crustdata, Similarweb, Semrush, Ahrefs, Crunchbase, or
+BuiltWith only when credentials already exist or their added precision changes the
+decision. The zero-auth lane must remain usable without them.
+
+### Product research gate
+
+Before recommending what to build or improve, complete every applicable layer:
+
+| Layer | Required evidence | Default lane |
+|---|---|---|
+| Discovery | 2 launch platforms, 5 relevant products | `dr discover`, `phunt`, BetaList |
+| Critique | 2 complete HN/Reddit threads | `dr hncomments`, `dr reddit` |
+| Pain | 20 reviews/comments, including low scores, across 2 sources | `dr negative`, G2, Trustpilot |
+| Technical | 3 repos inspected beyond README; stack and dependency risks | `dr gh`, GitHub code search |
+| Traction | 2 independent demand signals, captured with dates | Trends, SEO/traffic API, jobs, activity |
+| Money | pricing plus one funding, revenue, hiring, or deal signal | AppSumo, Indie Hackers, Wellfound |
+| Failure | 2 abandoned products or failed approaches | GitHub, HN, shutdown posts |
+
+For each claim, label:
+
+- **Observed**: directly present in a source
+- **Reported**: claimed by a founder, reviewer, or data vendor
+- **Estimated**: inferred from traffic, search, stars, jobs, or engagement
+- **Unknown**: unavailable or blocked; never replace it with a confident guess
+
+Maintain a contradiction ledger. If launch hype conflicts with reviews, traffic, repo
+activity, or long-term discussion, surface the conflict instead of averaging it away.
+Do not write a PRD, feature roadmap, market recommendation, or novelty claim until the
+gate is met or every missing lane is explicitly marked with its failed route and impact.
+
+### 4. Follow the heat
+
+A project, pain, or pattern that appears in at least two independent channels gets a deep dig:
+
+1. homepage and positioning
+2. docs and pricing
+3. GitHub org/repos, README, license, recent activity, representative code
+4. community reaction and complaints
+5. standards/protocols used
+6. distribution, retention loop, proof, moat, and failure modes
+
+Do not deep-dig a name only because the user mentioned it.
+
+### 5. Map build vs reuse
+
+Cluster results into:
+
+- direct competitors
+- adjacent/partial solutions
+- abandoned attempts (often demand evidence)
+- reusable infrastructure and licenses
+- unfilled wedge
+
+Before proposing a component, search whether a maintained permissively licensed implementation exists.
+
+### 6. Generate and kill ideas
+
+For each serious idea capture:
+
+- exact user
+- painful or exciting trigger
+- action completed in under 10 seconds
+- return trigger
+- share/invite trigger
+- proof artifact verifiable in under 90 seconds
+- one technical primitive used deeply
+- why current alternatives fail
+- direct competitor and clone risk
+- smallest real, non-mock build
+
+Apply `~/.config/agent-rules/product-judgment-hackathon.md` when present.
+Reject dashboards, generic wrappers, passive summaries, and products with no repeated action.
+
+### 7. Adversarial scoring
+
+Score shortlisted ideas against the real criteria, deadline, and implementation risk. Run:
+
+- official-criteria judge
+- product/market killer
+- technical feasibility check
+
+Inspect the strongest competitor's actual product and code before declaring novelty.
+A low-star repo can still be a complete competitor. Stars are signals, not proof of whitespace.
+
+### 8. Keep an auditable log
+
+Write either:
+
+- `docs/INDEPENDENT_DISCOVERY_YYYY-MM-DD.md`, or
+- `~/Documents/DeepResearch/<topic>/INDEPENDENT_DISCOVERY_YYYY-MM-DD.md`
+
+Log:
+
+- seed queries and why they were independent
+- each tool and backend used
+- every full-text URL
+- GitHub repos/files inspected
+- papers and transcripts read
+- source counts by lane
+- failures/rate limits and fallback paths
+- unresolved gaps
+
+## Output contract
+
+1. Decision and deadline
+2. Method, agents, tools, and blank-seed queries
+3. Source coverage table with quota counts
+4. Ranked evidence, not a link dump
+5. Competitor/build-vs-reuse map
+6. Cross-source patterns and contradictions
+7. Shortlisted opportunities with product-gate answers
+8. Adversarial scores and kill shots
+9. One committed recommendation plus a hedge
+10. Concrete next build/validation steps
+11. URL log path and remaining gaps
+
+## Instant-fail patterns
+
+- answering from user-provided links alone
+- treating agent-reach or a single search engine as "deep research"
+- counting search snippets as full-text reads
+- optionalizing GitHub, papers, or long-form sources for product research
+- one generic subagent that paraphrases search results
+- duplicating the same query across agents
+- declaring whitespace from stars without reading competitors
+- ideating before the discovery graph reaches the evidence bar
+- omitting the log or hiding failed source lanes
+
+## Autonomy
+
+Do not wait for more links or routine clarification. Make reasonable assumptions, log them,
+and continue until the evidence bar is met, the decision is supported, and the gaps are explicit.
+# Research tooling that exists on this machine, and the traps in it
+
+Use these before answering any Monad, hackathon or market question from memory.
+
+| Need | Command | Notes |
+|---|---|---|
+| Answer a question from pages, PDFs, contract source, or X search | `skim read <url|file> ... -q "<q>"`, `skim x "<query>" -q "<q>"` | Returns only the top passages, ranked on this Mac (BM25 + bge-small in MLX), zero LLM tokens. Signed-in pages and x.com go through `bhn deepsurge` in a pinned tab skim closes. Use before fetch_content/read_url/WebFetch; fall back to a full fetch only when passages miss. |
+| Which tool fits a request | `route "<request>"` | Rules for unambiguous signals, laya-mlx on the Mac mini for the rest. Held-out accuracy 23/24 (laya alone 15/24). Prints the command to run. |
+| A Monad fact | `monad-docs search "<regex>"`, `monad-docs page <slug>` | Local mirror of docs.monad.xyz/llms-full.txt (207 pages) plus the hackathon resources (177 links) and tracks pages. Every hit carries its Source URL. Auto-resyncs after 3 days. |
+| The docs' own AI assistant | `monad-docs ask "<question>"` | Mintlify assistant driven through `bhn deepsurge` in a tab it owns. Its HTTP API is hCaptcha-gated, so curl cannot reach it. Slow (agentic search, 1 to 4 min). Answers are a lead; confirm with `search`. |
+| Strategy / market, all engines at once | `~/Desktop/rs/rs sweep --engines pplx,grokweb,chatgpt,tinyfish,gemini "<q>"` then `~/Desktop/rs/rs verify --run latest` | |
+| X / last few weeks | `~/Desktop/rs/rs ask "<q>" -e grokweb` | |
+| Read any page as clean text, free | `webx <url> [maxchars]` | treg routed web.extract with `X-Treg-Route-Max-Cost: 0` baked in; exits 1 on no text; warns on stderr if a call is ever charged. Use before exa fetch or a browser. |
+| Typed decision between options | `jev "<state or @file>" "<question>" "optA|optB"` | AnyJev Tacit-4B on the Mac mini (port 8131). Prints per-option probability and `order_flip_consistent`; ~1 s warm, ~30 s cold. Consistency check beside a judge, not a fact source. |
+| Qwen 3.8 Max with web search | `qwenask [-t] "<q>"` | Reasoning and critique only, never a source: on 2026-11-05 it cited 8 GitHub repos and all 8 were 404. qwen-proxy on port 8797 (8787 belongs to headroom). Calls queue behind a lock, about 22 s each. RGV587 / 429 on even a tiny prompt means the session died: log in to chat.qwen.ai in deepsurge, then `qwen-proxy refresh-cookies` (needs `websocket-client` in /opt/homebrew/bin/python3) and restart the proxy. |
+| Screenshot a page | `shot <url> /tmp/x.png [w h]` | Own deepsurge tab, closed after. Then Read the png. Look at every UI you ship. |
+| Build with free models | `freecode <dir> "<task>" "<assert>" muse|bunny` | See workflow/freecode-parallel-lanes.md |
+
+## Traps, each one hit in practice
+
+- **`rs` is /usr/bin/rs, the BSD reshape utility.** The research pipeline is `~/Desktop/rs/rs`. Always use the full path; an agent told "use rs" silently ran the wrong binary.
+- **`bhn eval` returns null once the script has a `;` or a newline.** It switches to statement mode and returns only what you assign: `var __v = (function(){ ...; return x })();`. Plain single expressions return normally. The script still runs, so a null looks like "nothing there" rather than an error.
+- **deepsurge is shared; the attached tab moves under you.** Another agent's `use` re-attaches the profile, and your next `eval`/`goto`/`click` lands on its page. Open your own tab with a unique query string, look up its targetId in `bhn deepsurge tabs`, run `bhn deepsurge use <id>` before every command, and have every script check `location.search` for your nonce and return WRONG_TAB otherwise. Never `goto` in a shared profile: it navigates whatever tab is attached.
+- **Mintlify accordions mount on expand.** `innerText` of a collapsed page misses the content; click every `[aria-expanded=false]` first.
+- **classifier.dev refuses this network** ("Anonymous proxy traffic requires a funded API key"), from both the laptop and the mini. It needs a funded key the user places in env.
+- **jina screenshot quota is exhausted**; use `shot`.
+- **`eth_getLogs` on Monad's public RPC caps at 100 blocks.** A scan anchored only at a deployment block stops finding new events after maxWindows*100 blocks; scan both ends or use an indexer.
+
+## Phones
+
+- `simshot <url> out.png ["iPhone 16 Pro"]` opens the URL in real Mobile Safari on an iOS simulator and
+  screenshots it. Use it for every web app before calling it mobile-ready; a desktop browser at 390px
+  does not show safe areas, the Safari bar or dynamic viewport units. Xcode and the simulators are on
+  the MacBook only: the Mac mini has Command Line Tools and no Xcode, so it can bundle (`metro-mini`)
+  but cannot run a simulator.
+- Trap: `simctl openurl` times out until Mobile Safari has been launched once on that device, even after
+  `bootstatus` reports ready. simshot launches Safari first.
+
+## TinyFish fetch_content floods context (user rule, 2026-09-20, re-flagged 2026-09-26)
+
+`mcp__tinyfish__fetch_content` returns full page markdown plus every outbound link. Bare calls in the main
+context burned 40-68 KB each during Arbitrum Open House research, because the rule lived only in one
+project's memory and never loaded elsewhere.
+
+- Fetch order: Scrapling MCP first, `bhn deepsurge` for a real browser, TinyFish after that.
+- Route page reads through a subagent so the dump lands in its context and only the conclusion returns.
+- When calling TinyFish directly: always `links:false`, `image_links:false`, `page_metadata:false`, and
+  `include_selectors` (`["main"]`, `["article"]`). One URL per call on unknown pages, never a batch of 5.
+- Put this block in every research subagent prompt.
+
+## Research method is the rs pipeline, never keyword-scraping X (user rule, 2026-09-26)
+
+Idea selection and market questions run through `~/Desktop/rs/rs open` then `sweep --engines pplx,grokweb,chatgpt,tinyfish,gemini`,
+`deep` (Perplexity), `verify --run latest` (claims graded), `screen` (who works, who pays), plus `chatgpt ask` and existing docs.
+`xsignals scrape/full/run` drives the user's deepsurge browser session and is only for the one-time host-signal harvest of named
+host/judge handles at the start of an event. Never tell an agent to "harvest with xsignals" for product research, and never loop
+keyword searches on x.com through bhn. Hydrate a specific tweet via api.fxtwitter.com, which is read-only and needs no browser.
+
+hook: PostToolUse
+hook: PostToolUse
+hook: PostToolUse
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+hook: PreToolUse Completed
+exec
+/bin/zsh -lc 'route "15 buildable app concepts for Even Realities G2 glasses hackathon, prioritize repeated user pain and strong read-write demos" && ~/Desktop/rs/rs sweep --engines pplx,grokweb,chatgpt,tinyfish,gemini "Independent seed: recurring, high-friction moments for people using messaging, meetings, crypto trading, and work while unable to look at their phone; identify small glanceable eyewear actions with repeat use, citing full sources" && ~/Desktop/rs/rs verify --run latest' in /Users/kamal/Desktop/revenue/heads-up/research
+ exited 1 in 449ms:
+{
+ "tool": "sweep",
+ "via": "fallback (mini unreachable: IndexError)",
+ "confidence": null,
+ "run": "~/Desktop/rs/rs sweep --engines pplx,grokweb,chatgpt,tinyfish,gemini \"15 buildable app concepts for Even Realities G2 glasses hackathon, prioritize repeated user pain and strong read-write demos\""
+}
+Traceback (most recent call last):
+  File "/Users/kamal/Desktop/rs/rs", line 7, in <module>
+    main()
+    ~~~~^^
+  File "/Users/kamal/Desktop/rs/rspipe/cli.py", line 945, in main
+    args.fn(args)
+    ~~~~~~~^^^^^^
+  File "/Users/kamal/Desktop/rs/rspipe/cli.py", line 153, in cmd_sweep
+    run = store.Run.resolve(args.run) if args.run else store.Run.create(args.question)
+                                                       ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/kamal/Desktop/rs/rspipe/store.py", line 31, in create
+    os.makedirs(os.path.join(run.dir, "raw"), exist_ok=True)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen os>", line 244, in makedirs
+  File "<frozen os>", line 254, in makedirs
+PermissionError: [Errno 1] Operation not permitted: '/Users/kamal/Desktop/rs/runs/independent-seed-recurring-high-friction-1795154258'
+
+hook: PostToolUse
+hook: PostToolUse
+hook: PostToolUse
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+hook: PostToolUse Completed
+codex
+1. **Telegram Signal Tap:** Select priority chats; surface only their new messages, dictate a reply, and send after a glasses or ring confirmation.
+2. **Channel-to-Action Digest:** Turn chosen Telegram channel posts into a short digest with voice actions to save, share, or open a follow-up.
+3. **Reply Guard:** Draft replies to selected Telegram chats from their recent context, then let the wearer edit by voice or approve with one tap.
+4. **Crypto Community Pulse:** Track questions and alerts from chosen Telegram crypto groups, then reply with a source-linked answer or saved snippet.
+5. **Next Meeting Brief:** Glance at the next calendar event, hear a short brief from connected notes, and dictate a task or follow-up.
+6. **Inbox in Thirty Seconds:** Read one prioritized email at a time and reply, archive, or create a task by voice with confirmation.
+7. **Meeting Move:** Ask to reschedule the next meeting, see the proposed time on the display, and confirm before the calendar changes.
+8. **Notes Answer:** Ask a short voice question and get a concise answer from connected notes, with a source title to verify it.
+9. **Telegram-to-Task Handoff:** Convert a selected message into a task with its sender and context, then confirm the task is saved.
+10. **Wallet Check and Send:** Read a connected wallet balance, prepare a testnet transfer by voice, and show the destination and amount for confirmation.
+11. **Odds Check:** Follow one chosen prediction market, glance at live odds, and place a testnet position only after a clear confirmation.
+12. **Position Guard:** Monitor one open paper-trading position and show a voice-confirmable reduce or close action when its chosen threshold is hit.
+13. **Trade Risk Check:** Before a paper order, speak the ticker and size; see estimated exposure and confirm or cancel with a tap.
+14. **Price Alert Reply:** Review a triggered stock or crypto price alert and dictate a note or paper-trade action without opening the phone.
+15. **Voice Inbox for Teams:** Read new messages from chosen Slack or Discord channels, dictate a reply, and confirm before sending.
+
+Skipped: market validation and source logging because the local research workflow could not write its run log. API access, STT latency, and SDK interaction limits still need verification.
+hook: Stop
+hook: Stop
+hook: Stop
+hook: Stop Completed
+hook: Stop Completed
+hook: Stop Completed
+tokens used
+39,971
+1. **Telegram Signal Tap:** Select priority chats; surface only their new messages, dictate a reply, and send after a glasses or ring confirmation.
+2. **Channel-to-Action Digest:** Turn chosen Telegram channel posts into a short digest with voice actions to save, share, or open a follow-up.
+3. **Reply Guard:** Draft replies to selected Telegram chats from their recent context, then let the wearer edit by voice or approve with one tap.
+4. **Crypto Community Pulse:** Track questions and alerts from chosen Telegram crypto groups, then reply with a source-linked answer or saved snippet.
+5. **Next Meeting Brief:** Glance at the next calendar event, hear a short brief from connected notes, and dictate a task or follow-up.
+6. **Inbox in Thirty Seconds:** Read one prioritized email at a time and reply, archive, or create a task by voice with confirmation.
+7. **Meeting Move:** Ask to reschedule the next meeting, see the proposed time on the display, and confirm before the calendar changes.
+8. **Notes Answer:** Ask a short voice question and get a concise answer from connected notes, with a source title to verify it.
+9. **Telegram-to-Task Handoff:** Convert a selected message into a task with its sender and context, then confirm the task is saved.
+10. **Wallet Check and Send:** Read a connected wallet balance, prepare a testnet transfer by voice, and show the destination and amount for confirmation.
+11. **Odds Check:** Follow one chosen prediction market, glance at live odds, and place a testnet position only after a clear confirmation.
+12. **Position Guard:** Monitor one open paper-trading position and show a voice-confirmable reduce or close action when its chosen threshold is hit.
+13. **Trade Risk Check:** Before a paper order, speak the ticker and size; see estimated exposure and confirm or cancel with a tap.
+14. **Price Alert Reply:** Review a triggered stock or crypto price alert and dictate a note or paper-trade action without opening the phone.
+15. **Voice Inbox for Teams:** Read new messages from chosen Slack or Discord channels, dictate a reply, and confirm before sending.
+
+Skipped: market validation and source logging because the local research workflow could not write its run log. API access, STT latency, and SDK interaction limits still need verification.

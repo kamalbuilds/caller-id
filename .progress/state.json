@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "project": {
+    "name": "caller-id",
+    "created": "2026-11-20T06:16:48+00:00"
+  },
+  "features": [
+    {
+      "id": "incoming-call",
+      "title": "Incoming call card: graded caller + sized testnet order, tap to answer",
+      "priority": "high",
+      "tags": [],
+      "product": true,
+      "product_gate": {
+        "user": "Perp traders who follow Telegram signal channels and act on calls themselves (Cornix segment, 50K+ downloads)",
+        "buyer": "The trader, Pro tier; signal channel admins who want an independent public grade",
+        "job": "Decide in seconds whether to take a Telegram trade call, and take it with a stop, without unlocking the phone",
+        "verb": "Tap on the glasses places a Hyperliquid testnet order with reduce-only stop; double-tap declines",
+        "wedge": "Caller's record replayed on Hyperliquid candles, shown on the call itself, plus risk-sized order",
+        "direct_alternative": "Cornix (auto-executes Telegram calls on Hyperliquid and exchanges); ChainRated / x-trades.live (grade channels on a website)",
+        "new_capability": "Per-call answer or decline at a glance with an independent grade of that caller and the stop attached; Cornix never asks, graders never execute",
+        "kill_shot": "Cornix already executes Telegram calls on Hyperliquid and shows marketplace channel stats; the glasses add only a screen",
+        "evidence": [
+          "https://appss.tg/app/cornix-trading 10.4K MAU paying for call execution",
+          "https://x.com/TradeLikeDonnar/status/2112899104057540724 providers delete losing signals",
+          "https://chainrated.com/guides/verifying/how-to-verify-a-crypto-signal-channel/ 51% of 3,175 signals have no stop",
+          "https://thegodfunded.com/en/tools/cornix/ auto-execution loses as fast as the channel"
+        ],
+        "decision": "pass",
+        "updated": "2026-11-20T06:16:48+00:00"
+      },
+      "blocked": null,
+      "notes": [],
+      "criteria": [
+        {
+          "kind": "auto",
+          "name": "gtm",
+          "cmd": "gtm check caller-id",
+          "last_run": "2026-11-20T06:16:53+00:00",
+          "last_exit": 0,
+          "duration_ms": 128,
+          "output_tail": "PASS gtm/caller-id: people 5, X 3, forum 2, blog 3, paper 1, edge 10 (fresh 8, used 5)"
+        },
+        {
+          "kind": "auto",
+          "name": "cmd",
+          "cmd": "node spikes/hl/probe.mjs",
+          "last_run": "2026-11-20T06:16:56+00:00",
+          "last_exit": 0,
+          "duration_ms": 3002,
+          "output_tail": "1m bars 5234 from 2026-11-16 last close 1741.4\n15m bars 5016 from 2026-09-29 last close 1741.4\n1h bars 5004 from 2026-04-25 last close 1741.4\ntestnet perps 213 ETH 1726.8 BTC 62245.0 SOL 72.0805"
+        }
+      ]
+    }
+  ],
+  "customers": [],
+  "history": [
+    {
+      "ts": "2026-11-20T06:16:48+00:00",
+      "checked": 1,
+      "failed_criteria": 0
+    },
+    {
+      "ts": "2026-11-20T06:16:56+00:00",
+      "checked": 1,
+      "failed_criteria": 0
+    }
+  ],
+  "updated": "2026-11-20T06:16:56+00:00"
+}

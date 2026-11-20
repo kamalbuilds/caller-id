@@ -1,0 +1,170 @@
+{
+ "4141258ec72c4fef": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://x.com/PR0H0S/status/2123574292998758739",
+  "file": "DEMAND.md",
+  "line": 6,
+  "at": "2026-11-20"
+ },
+ "e7617614c69532ce": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://x.com/TradeLikeDonnar/status/2112899104057540724",
+  "file": "DEMAND.md",
+  "line": 13,
+  "at": "2026-11-20"
+ },
+ "c4a2f743462c5a0a": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://x.com/DegenKit_/status/2123054879421727141",
+  "file": "DEMAND.md",
+  "line": 20,
+  "at": "2026-11-20"
+ },
+ "50244dbe69459f08": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://www.reddit.com/r/EvenRealities/comments/1tc2kwe/even_g2_users_what_apps_from_the_hub_have_you/ollgpg8/",
+  "file": "DEMAND.md",
+  "line": 34,
+  "at": "2026-11-20"
+ },
+ "db4cd6bb179ab3b7": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://www.reddit.com/r/EvenRealities/comments/1urvky0/even_g2_integrations_apps_wish_list/owj2snw/",
+  "file": "DEMAND.md",
+  "line": 41,
+  "at": "2026-11-20"
+ },
+ "fffbf1cf266047c2": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://chainrated.com/guides/verifying/how-to-verify-a-crypto-signal-channel/",
+  "file": "DEMAND.md",
+  "line": 48,
+  "at": "2026-11-20"
+ },
+ "50220ef17b5c55d1": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://x-trades.live/guides/are-crypto-signals-legit",
+  "file": "DEMAND.md",
+  "line": 55,
+  "at": "2026-11-20"
+ },
+ "3fd60ba10498fa6d": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://thegodfunded.com/en/tools/cornix/",
+  "file": "DEMAND.md",
+  "line": 62,
+  "at": "2026-11-20"
+ },
+ "764b5711990ebc9b": {
+  "ok": true,
+  "why": "quote found",
+  "url": "https://arxiv.org/abs/2609.01176",
+  "file": "DEMAND.md",
+  "line": 69,
+  "at": "2026-11-20"
+ },
+ "3546bbac05b9c514": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://www.npmjs.com/package/@evenrealities/evenhub-simulator",
+  "file": "EDGE.md",
+  "line": 8,
+  "at": "2026-11-20"
+ },
+ "869b8ce758b43096": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://www.npmjs.com/package/@evenrealities/even_hub_sdk",
+  "file": "EDGE.md",
+  "line": 15,
+  "at": "2026-11-20"
+ },
+ "16f309e5dc181aab": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://www.npmjs.com/package/@evenrealities/evenhub-cli",
+  "file": "EDGE.md",
+  "line": 22,
+  "at": "2026-11-20"
+ },
+ "a97ad2b4adda7145": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://www.npmjs.com/package/@maticsh/testing",
+  "file": "EDGE.md",
+  "line": 29,
+  "at": "2026-11-20"
+ },
+ "ecfa52b539b4c147": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://github.com/nktkas/hyperliquid",
+  "file": "EDGE.md",
+  "line": 36,
+  "at": "2026-11-20"
+ },
+ "f152db642b21579a": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://www.npmjs.com/package/@evenrealities/pretext",
+  "file": "EDGE.md",
+  "line": 43,
+  "at": "2026-11-20"
+ },
+ "5fb061158b212f5d": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://www.npmjs.com/package/even-sim-recorder",
+  "file": "EDGE.md",
+  "line": 50,
+  "at": "2026-11-20"
+ },
+ "d167636c35628d9e": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://github.com/gram-js/gramjs",
+  "file": "EDGE.md",
+  "line": 57,
+  "at": "2026-11-20"
+ },
+ "577f8e5b4918fee3": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://www.npmjs.com/package/@tonconnect/sdk",
+  "file": "EDGE.md",
+  "line": 64,
+  "at": "2026-11-20"
+ },
+ "bf5de150683d9978": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://arxiv.org/abs/2609.01176",
+  "file": "EDGE.md",
+  "line": 71,
+  "at": "2026-11-20"
+ },
+ "fa2788c220cd797f": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://cornix.io/",
+  "file": "USERS.md",
+  "line": 16,
+  "at": "2026-11-20"
+ },
+ "4f38610d59b728ed": {
+  "ok": true,
+  "why": "reachable",
+  "url": "https://appss.tg/app/cornix-trading",
+  "file": "USERS.md",
+  "line": 21,
+  "at": "2026-11-20"
+ }
+}

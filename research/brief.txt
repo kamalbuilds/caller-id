@@ -1,0 +1,10 @@
+Heads Up: Even Realities Hackathon by TVM Ventures & Daos Hub. 7-day online, Nov 23-29 2026. $10k pool.
+Read a new Telegram message, check who you are meeting next, get a short answer from your AI. Even G2 puts a private display in everyday eyewear. Take the services people already use every day, starting with Telegram, and make them work on G2.
+A great G2 app shows one thing that matters, then lets you act on it in seconds: reply by voice, confirm with a tap on the glasses or the R1 ring. Read and write is judged first.
+Tracks: 01 Messaging & News (Telegram accounts/bots/channels/Mini Apps, Discord, Slack): new messages only from chats you pick; digest of Telegram channels and crypto communities; reply by voice or approve an AI-drafted reply.
+02 Crypto & DeFi (Gram Wallet, Polymarket, Hyperliquid, Trust Wallet): check wallet balance, live odds or open position; place a testnet bet or order by voice and confirm with one tap.
+03 Exchanges & Stocks (Binance, OKX, Bybit, Coinbase, Interactive Brokers): follow PnL, positions and price alerts during a trading session; confirm quick actions like "Move $500 from spot to margin? Yes / No".
+04 AI Assistants & Work (Claude, ChatGPT, OpenRouter, Notion, Google Workspace): short brief before next meeting; clear inbox in 30 seconds; answer from your notes; reply to email, add task, move meeting by voice.
+Special prize: Best Telegram integration, any track.
+Hardware: monochrome green 576x288, mic, touch on glasses, R1 ring, no camera, no speaker. Web app in WebView, Even Hub SDK. One app on screen at a time; no notifications from other apps; bring your own STT; backend required.
+Judging: Usefulness on G2 30%, Read and write 25%, Technical execution 20%, UX for display and voice 15%, Business potential and safety 10%. Demos use testnet, paper trading or read-only.
