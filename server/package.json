@@ -2,9 +2,14 @@
   "name": "caller-id-server",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=24" },
+  "engines": {
+    "node": ">=24"
+  },
   "scripts": {
     "test": "node --test 'test/**/*.test.ts'",
     "start": "node src/main.ts"
+  },
+  "dependencies": {
+    "@nktkas/hyperliquid": "^0.33.3"
   }
 }
