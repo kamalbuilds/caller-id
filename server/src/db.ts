@@ -43,7 +43,7 @@ CREATE TABLE IF NOT EXISTS answers (
   leverage     REAL,
   liq_px       REAL,
   order_status TEXT,
-  hl_oid       TEXT,
+  hl_oid       INTEGER,
   fill_px      REAL,
   created_at   TEXT
 );
