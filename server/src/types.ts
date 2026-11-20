@@ -100,3 +100,15 @@ export interface CallCard {
   screen: 'ring' | 'voicemail'
   screenReason: string
 }
+
+export interface AnswerResult {
+  status: 'filled' | 'resting' | 'error'
+  oid?: number
+  fillPx?: number
+  error?: string
+}
+
+// Places the entry with its reduce-only stop and TP1 on the exchange. Implemented in trader.ts.
+export interface Trader {
+  placeBracket(card: CallCard, plan: OrderPlan): Promise<AnswerResult>
+}
