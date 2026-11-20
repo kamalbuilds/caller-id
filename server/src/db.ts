@@ -25,7 +25,7 @@ CREATE TABLE IF NOT EXISTS calls (
 );
 
 CREATE TABLE IF NOT EXISTS outcomes (
-  callId              TEXT PRIMARY KEY,
+  call_id             TEXT PRIMARY KEY,
   status              TEXT NOT NULL,
   r                   REAL,
   filledAt            INTEGER,
