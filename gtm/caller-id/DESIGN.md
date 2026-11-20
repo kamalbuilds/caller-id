@@ -42,3 +42,13 @@ Shown on the card, from the ledger: "Following this caller at stated leverage: l
 Away guard: when price is within half the stop distance of the stop, the lens (if open) and the Telegram bot ring once with one action: "cut half". Never automatic.
 
 Check the build must pass (written week of 11-23): a property test that generates random calls (coin, side, entry, stop or none, stated leverage, account size) and asserts for every order produced: liquidation price beyond the stop by at least 2x the stop distance, stop present, risk <= budget, total open risk <= cap. Mutation: drop rule 1's cap and the test must fail.
+
+## What Even's reviewers and judges test (rs runs even-realities-g2-even-hub-what-do-even-1795164459, tvm-ventures-steve-yun-dubai-and-daos-hu-1795164462)
+
+Even's submission review ("pocket test"): launches with the phone locked and the Even app backgrounded; core flow completes with glasses and ring alone; first run that needs setup explains what to do, never a black screen; setup persists; every gesture gets feedback; long-running work continues with the phone locked; responsive after idle and app switches; exit cleans up. Test on a beta build with a five-minute locked-phone run, not QR local testing.
+
+Even's stated philosophy: "An app on Even Hub borrows a corner of your vision and a few gestures of your hand, and gives them back the moment you are done." Builder Day awards: Best Everyday Use Case, Best Brand Fit (Quiet Tech).
+
+Design consequence, quiet by default: Caller ID screens calls. Only calls that pass the screen ring the lens (caller graded at or above the user's bar, entry still takeable, risk fits). Everything else goes to Voicemail: a silent list read when the user asks, summarized once per hour at most. A judge sees one ring, not a stream.
+
+TVM portfolio is all financial primitives, including a perp DEX (Tradoor), DeDust, Factorial, Torch, Fiva, Ethena (https://www.tvm.ventures/). Steve Yun (2025): payments plus Mini Apps fit TON; distribution (untargeted Telegram ads) is the bottleneck. Caller ID's acquisition loop through callers' own channels answers that bottleneck directly.
