@@ -229,7 +229,9 @@ await bridge.createStartUpPageContainer(new CreateStartUpPageContainer({ contain
 lastContent = render(state)
 
 bridge.onEvenHubEvent(event => {
-  const t = event.sysEvent?.eventType ?? event.textEvent?.eventType
+  // CLICK_EVENT is 0, and the host drops a zero eventType from the JSON, so a tap arrives with no eventType at all
+  const raw = event.sysEvent?.eventType ?? event.textEvent?.eventType
+  const t = raw ?? (event.sysEvent != null || event.textEvent != null ? OsEventTypeList.CLICK_EVENT : undefined)
   if (t === OsEventTypeList.CLICK_EVENT) apply({ type: 'tap' })
   else if (t === OsEventTypeList.DOUBLE_CLICK_EVENT) apply({ type: 'double' })
   else if (t === OsEventTypeList.SCROLL_TOP_EVENT || t === OsEventTypeList.SCROLL_BOTTOM_EVENT) {
