@@ -12,3 +12,6 @@ spikes/tme/*.html
 server/data/
 video/vo/
 video/*.log
+video/shots/*/f*.png
+video/film/out/
+video/vo/

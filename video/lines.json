@@ -1,0 +1,100 @@
+{
+ "voice": "kamal",
+ "maxWps": 2.4,
+ "gap": 0.35,
+ "terms": [
+  [
+   "Caller ID",
+   "caller\\s*i\\.?\\s*d\\.?"
+  ],
+  [
+   "G2",
+   "g\\s*(2|two)"
+  ]
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "text": "Every day, Telegram channels tell you to go long with twenty times leverage."
+  },
+  {
+   "id": "l02",
+   "text": "Nobody tells you how their last calls went.",
+   "pauseAfter": 0.7
+  },
+  {
+   "id": "l03",
+   "text": "This is Caller ID, on Even G2.",
+   "tts": "This is Caller I D, on Even G two."
+  },
+  {
+   "id": "l04",
+   "text": "When a call lands in a channel you follow, your lens rings."
+  },
+  {
+   "id": "l05",
+   "text": "You see who is calling."
+  },
+  {
+   "id": "l06",
+   "text": "Their record, replayed on real Hyperliquid candles."
+  },
+  {
+   "id": "l07",
+   "text": "Whether the entry is still takeable right now."
+  },
+  {
+   "id": "l08",
+   "text": "And an order already sized to your risk, with the stop attached.",
+   "pauseAfter": 0.6
+  },
+  {
+   "id": "l09",
+   "text": "Tap to answer."
+  },
+  {
+   "id": "l10",
+   "text": "A real bracket order goes to Hyperliquid testnet."
+  },
+  {
+   "id": "l11",
+   "text": "Entry, stop and take profit, in one tap.",
+   "pauseAfter": 0.7
+  },
+  {
+   "id": "l12",
+   "text": "Everything else goes to voicemail."
+  },
+  {
+   "id": "l13",
+   "text": "Late calls. Unproven callers. Trades that were already gone."
+  },
+  {
+   "id": "l14",
+   "text": "One channel was liquidated on ten of its last twenty calls, at its own leverage.",
+   "pauseAfter": 0.7
+  },
+  {
+   "id": "l15",
+   "text": "Two thousand calls, read from fifty two public channels."
+  },
+  {
+   "id": "l16",
+   "text": "Each one checked against the market, not the caller's recap.",
+   "pauseAfter": 0.6
+  },
+  {
+   "id": "l18",
+   "text": "A price feed tells you what the market did. This tells you whether to answer."
+  },
+  {
+   "id": "l19",
+   "text": "Your risk, not the caller's: one percent, a stop attached, and a liquidation that cannot arrive first."
+  },
+  {
+   "id": "l17",
+   "text": "Caller ID. Screen the call before you take the trade.",
+   "tts": "Caller I D. Screen the call before you take the trade."
+  }
+ ]
+}
