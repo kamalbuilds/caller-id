@@ -9,3 +9,6 @@ spikes/tme/*.html
 .progress/FIELD.md
 .progress/field/
 .progress/
+server/data/
+video/vo/
+video/*.log

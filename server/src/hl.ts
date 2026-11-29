@@ -17,8 +17,11 @@ export function pickInterval(startMs: number, nowMs: number): '1m' | '15m' | '1h
   return '1h'
 }
 
-export async function info(body: object, backoffMs = 2_000): Promise<any> {
-  const url = process.env.HL_INFO_URL || 'https://api.hyperliquid.xyz/info'
+export async function info(
+  body: object,
+  backoffMs = 2_000,
+  url = process.env.HL_INFO_URL || 'https://api.hyperliquid.xyz/info',
+): Promise<any> {
   for (let attempt = 0; ; attempt++) {
     const res = await fetch(url, {
       method: 'POST',

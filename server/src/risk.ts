@@ -26,9 +26,11 @@ export function planOrder(input: PlanInput): OrderPlan | OrderReject {
   const riskUsd = (accountUsd * riskPct) / 100
   const size = riskUsd / stopDist
   const notional = size * entry
+  if (notional < 10) return { reject: `order value $${notional.toFixed(2)} is under the Hyperliquid $10 minimum at this account size` }
   const leverage = Math.max(1, Math.ceil(notional / ((accountUsd * marginCapPct) / 100)))
   const maxSafe = Math.floor(1 / ((2 * stopDist) / entry + 1 / (2 * maxLev)))
   const allowed = Math.min(maxLev, maxSafe)
+  if (allowed < 1) return { reject: 'the stop is too tight for any liquidation-safe leverage at this account size' }
   if (leverage > allowed) {
     return { reject: `required leverage ${leverage}x exceeds the safe maximum ${allowed}x for this stop distance` }
   }

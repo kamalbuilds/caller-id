@@ -16,6 +16,7 @@ import type {
 import { buildCard, buildFeed, type Settings } from './service.ts'
 import { callerRecord } from './grade.ts'
 import { listCalls } from './ingest.ts'
+import { tryPage } from './try.ts'
 
 const DAY = 86_400_000
 const RISK_STEPS = [0.5, 1, 2]
@@ -26,6 +27,7 @@ export interface ApiDeps {
   getMeta: () => Promise<{ coin: string; maxLeverage: number; szDecimals: number }[]>
   getCandles: (coin: string, startMs: number, endMs: number) => Promise<Candle[]>
   trader: Trader | null
+  getAccountUsd?: () => Promise<number>
   settings: Settings
   now: () => Date
 }
@@ -85,6 +87,8 @@ interface RequestCtx {
   records: Map<string, Outcome[]>
   openRiskPct: number
   nowMs: number
+  accountUsd: number
+  accountSource: 'exchange' | 'reference'
 }
 
 async function prepareCtx(db: DatabaseSync, deps: ApiDeps): Promise<RequestCtx> {
@@ -110,7 +114,16 @@ async function prepareCtx(db: DatabaseSync, deps: ApiDeps): Promise<RequestCtx> 
     .prepare("SELECT COALESCE(SUM(risk_pct), 0) AS s FROM answers WHERE order_status IN ('filled', 'resting')")
     .get() as { s: number }
 
-  return { mids, maxLev, records, openRiskPct: risk.s, nowMs }
+  const accountUsd = deps.getAccountUsd ? await deps.getAccountUsd() : deps.settings.accountUsd
+  return {
+    mids,
+    maxLev,
+    records,
+    openRiskPct: risk.s,
+    nowMs,
+    accountUsd,
+    accountSource: deps.getAccountUsd ? 'exchange' : 'reference',
+  }
 }
 
 function recordFor(ctx: RequestCtx, handle: string): CallerRecord {
@@ -136,7 +149,7 @@ async function cardForCall(
     record: recordFor(ctx, call.handle),
     candles,
     openRiskPct: ctx.openRiskPct,
-    settings: deps.settings,
+    settings: { ...deps.settings, accountUsd: ctx.accountUsd },
     riskPct,
   })
 }
@@ -193,6 +206,13 @@ export function createServer(deps: ApiDeps): http.Server {
       return
     }
 
+    if (req.method === 'GET' && path === '/try') {
+      const page = tryPage()
+      res.writeHead(200, { 'content-type': 'text/html; charset=utf-8', 'content-length': Buffer.byteLength(page) })
+      res.end(page)
+      return
+    }
+
     if (req.method === 'GET' && path === '/api/feed') {
       const ctx = await prepareCtx(db, deps)
       const since = new Date(ctx.nowMs - deps.settings.feedWindowMs).toISOString()
@@ -234,6 +254,7 @@ export function createServer(deps: ApiDeps): http.Server {
       json(res, 200, {
         ringing: feed.ringing,
         voicemail: feed.voicemail,
+        account: { usd: ctx.accountUsd, source: ctx.accountSource },
         positions,
         channels: channels.n,
         lastCallAgo: lastCallAgo(db, ctx.nowMs),
@@ -250,7 +271,8 @@ export function createServer(deps: ApiDeps): http.Server {
         return
       }
       const ctx = await prepareCtx(db, deps)
-      json(res, 200, await cardForCall(db, call, ctx, deps))
+      const q = Number(url.searchParams.get('riskPct'))
+      json(res, 200, await cardForCall(db, call, ctx, deps, RISK_STEPS.includes(q) ? q : undefined))
       return
     }
 
