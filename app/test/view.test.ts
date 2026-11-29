@@ -98,3 +98,18 @@ test('voicemail lines carry a short reason code, never a sentence cut mid-word',
   assert.ok(vm.includes('missed'))
   assert.ok(!vm.includes('The move'))
 })
+
+test('sub-1 prices keep a real liquidation price and ratios stay short', () => {
+  const sui: CallCard = {
+    ...card, coin: 'SUI', side: 'short', statedLeverage: null, entry: 0.6514, stop: 0.6561, targets: [0.6491, 0.6467],
+    distancePct: 0.0015,
+    record: { ...card.record, tp1Rate: 1, avgR: 0.38461, liqAtStated: { n: 0, of: 0 } },
+    order: { riskPct: 1, riskUsd: 100, size: 21276.6, notional: 13859, leverage: 7, liqPx: 0.7397, stop: 0.6561, stopSource: 'caller', tp1: 0.6491 },
+  }
+  const s = renderIncoming(sui, 1)
+  fits(s)
+  assert.ok(s.includes('liq 0.7397'), s)
+  assert.ok(s.includes('0.4R avg'), s)
+  assert.ok(s.includes('TAKEABLE +0.00%'), s)
+  assert.ok(s.includes('21277 SUI'), s)
+})

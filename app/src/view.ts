@@ -71,17 +71,17 @@ const tpLine = (card: CallCard): string => {
 }
 
 const recordLine = (card: CallCard): string => {
-  const r = card.record.avgR == null ? '--' : `${fmt(card.record.avgR, 1)}R`
+  const r = card.record.avgR == null ? '--' : `${card.record.avgR.toFixed(1)}R`
   return `TP1 ${pct(card.record.tp1Rate)}  ${r} avg  ${card.record.calls} calls`
 }
 
 const entryLine = (card: CallCard): string =>
-  `${card.entryState} ${card.distancePct >= 0 ? '+' : ''}${fmt(card.distancePct)}%`
+  `${card.entryState} ${card.distancePct >= 0 ? '+' : ''}${card.distancePct.toFixed(2)}%`
 
 const orderLine = (card: CallCard, riskPct: number): string | null => {
   if ('reject' in card.order) return null
   const o = card.order
-  return `risk ${fmt(riskPct)}%  ${fmt(o.size)} ${card.coin}  ${o.leverage}x  liq ${fmt(Math.round(o.liqPx))}`
+  return `risk ${fmt(riskPct)}%  ${o.size >= 1000 ? Math.round(o.size) : fmt(o.size)} ${card.coin}  ${o.leverage}x  liq ${fmt(o.liqPx)}`
 }
 
 export const shortReason = (card: CallCard): string => {
