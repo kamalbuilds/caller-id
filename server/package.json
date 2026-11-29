@@ -10,6 +10,7 @@
     "start": "node --env-file-if-exists=.env src/main.ts"
   },
   "dependencies": {
-    "@nktkas/hyperliquid": "^0.33.3"
+    "@nktkas/hyperliquid": "^0.33.3",
+    "viem": "^2.38.5"
   }
 }

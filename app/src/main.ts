@@ -129,7 +129,7 @@ interface FeedReply {
 
 const poll = async (): Promise<void> => {
   try {
-    const res = await fetch(`${API}/api/feed`)
+    const res = await fetch(`${API}/api/feed?riskPct=${state.riskPct}`)
     if (!res.ok) throw new Error(`HTTP ${res.status}`)
     const feed = (await res.json()) as FeedReply
     apiReachable = true

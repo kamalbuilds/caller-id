@@ -36,22 +36,24 @@ export const POST = {
 export const CALL = {
   handle: "valuealphacrypto",
   side: "SHORT",
-  coin: "ETH",
-  entry: "1622.06",
-  stop: "1661.08",
-  targets: "1593 / 1575.5",
+  coin: "SOL",
+  entry: "70.29",
+  stop: "70.96",
+  targets: "69.79 / 69.49",
   tp1: "73%",
   avgR: "+0.2R",
   calls: 65,
   state: "TAKEABLE",
-  riskUsd: 100,
-  size: "2.57",
-  leverage: 3,
-  liq: "2130.4",
-  stopGap: "38.85",
-  liqGap: "508.27",
-  multiple: "13.1",
+  riskUsd: 0.21,
+  size: "0.31",
+  leverage: 6,
+  liq: "80.25",
+  stopGap: "0.67",
+  liqGap: "9.96",
+  multiple: "14.9",
 };
+
+export const FILL = { px: "70.03", oid: "66161771175", liq: "77.86", stopOid: "66161771176", tpOid: "66161771177" };
 
 export const CHANNEL = {
   handle: "CryptoFutureKing",

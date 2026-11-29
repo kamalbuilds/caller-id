@@ -245,7 +245,7 @@ function loadCard(){
  return getJson('/api/calls/'+encodeURIComponent(id)+'?riskPct='+st.risk).then(function(r){st.card=r.ok?r.body:st.feed.ringing})}
 function poll(){
  if(st.result||st.busy)return
- getJson('/api/feed').then(function(r){if(!r.ok)throw new Error(r.body.error||'HTTP '+r.status);st.feed=r.body;st.err='';return loadCard()}).catch(function(e){st.err=String(e.message||e)}).then(draw)}
+ getJson('/api/feed?riskPct='+st.risk).then(function(r){if(!r.ok)throw new Error(r.body.error||'HTTP '+r.status);st.feed=r.body;st.err='';return loadCard()}).catch(function(e){st.err=String(e.message||e)}).then(draw)}
 function answer(){
  if(!st.card||st.result||st.busy||rej(st.card))return
  st.busy=true;st.picked=null;draw()

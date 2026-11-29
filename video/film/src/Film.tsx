@@ -1,8 +1,9 @@
 import React from "react";
 import { AbsoluteFill, Audio, Easing, interpolate, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { C, MONO } from "./theme";
-import { CALL, CHANNEL, f, SCALE, T, VM } from "./data";
+import { CALL, CHANNEL, FILL, f, SCALE, T, VM } from "./data";
 
+const HAS_FILL = true;
 const ease = Easing.bezier(0.16, 1, 0.3, 1);
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 
@@ -33,11 +34,11 @@ const Beat: React.FC<{ from: number; to: number; children: React.ReactNode; fade
 
 const INCOMING = [
   "INCOMING  @valuealphacrypto",
-  "SHORT ETH  entry 1622.06  stop 1661.08 ours",
-  "TP 1593 / 1575.5",
+  "SHORT SOL  entry 70.29  stop 70.96",
+  "TP 69.79 / 69.49",
   "TP1 73%  +0.2R avg  65 calls",
-  "TAKEABLE -0.93%",
-  "risk 1%  2.57 ETH  3x  liq 2130.4",
+  "TAKEABLE +0.11%",
+  "risk 1%  0.31 SOL  6x  liq 80.25",
   "answer / decline",
 ];
 
@@ -174,7 +175,7 @@ const Phone: React.FC<{ appear?: number; glow?: number; style?: React.CSSPropert
       <div style={{ fontSize: 12, color: C.ink }}>valuealphacrypto</div>
     </div>
     <div style={{ marginTop: 12, fontSize: 12.5, lineHeight: 1.65, color: "#cfcfd4", whiteSpace: "pre-wrap" }}>
-      {"#ETH/USDT\nDirection: SHORT\nEntry: 1622.06\nStop Loss: 1661.08\nTargets: 1593 / 1575.5"}
+      {"#SOL/USDT\nDirection: SHORT\nEntry: 70.29\nStop Loss: 70.96\nTargets: 69.79 / 69.49"}
     </div>
     <div style={{ marginTop: 14, fontSize: 11, color: C.dim }}>forwarded 3 times</div>
   </div>
@@ -347,7 +348,7 @@ const EntryScene: React.FC = () => {
           <div style={{ position: "absolute", left: `${18 + travel * 40}%`, bottom: 0, width: 2, height: "100%", background: C.lens, opacity: 0.25 + travel * 0.6 }} />
           <div style={{ position: "absolute", left: `${18 + travel * 40}%`, bottom: -34, fontSize: 14, letterSpacing: "0.12em", color: C.lens, whiteSpace: "nowrap" }}>price now</div>
           <div style={{ position: "absolute", left: "18%", bottom: 0, width: 2, height: "62%", background: "#4a4a52" }} />
-          <div style={{ position: "absolute", left: "18%", top: -30, fontSize: 14, letterSpacing: "0.12em", color: C.muted, whiteSpace: "nowrap" }}>entry 1622.06</div>
+          <div style={{ position: "absolute", left: "18%", top: -30, fontSize: 14, letterSpacing: "0.12em", color: C.muted, whiteSpace: "nowrap" }}>entry 70.29</div>
           <div style={{ position: "absolute", left: "18%", right: `${100 - (18 + travel * 40)}%`, bottom: 60, height: 2, background: `rgba(61,255,122,${0.2 + travel * 0.5})` }} />
         </div>
         <div style={{ marginTop: 60, display: "flex", gap: 30, alignItems: "baseline", ...useRise(16, 12, 24) }}>
@@ -374,20 +375,20 @@ const OrderScene: React.FC = () => {
           <div style={{ marginTop: 20, fontSize: 92, lineHeight: 1, color: C.ink }}>$100</div>
           <div style={{ marginTop: 12, fontSize: 19, color: C.muted }}>1% of the account, not the caller's 20x</div>
           <div style={{ marginTop: 26, fontSize: 22, color: C.ink }}>
-            {CALL.size} ETH <span style={{ color: C.dim }}>at</span> {CALL.leverage}x <span style={{ color: C.dim }}>isolated</span>
+            {CALL.size} SOL <span style={{ color: C.dim }}>at</span> {CALL.leverage}x <span style={{ color: C.dim }}>isolated</span>
           </div>
         </div>
         <div style={{ width: 860 }}>
           <div style={{ display: "flex", justifyContent: "space-between", fontSize: 13, letterSpacing: "0.14em", color: C.dim, textTransform: "uppercase" }}>
-            <span>stop 38.85 away</span>
-            <span>liquidation 508.27 away</span>
+            <span>stop 0.67 away</span>
+            <span>liquidation 9.96 away</span>
           </div>
           <div style={{ marginTop: 14, height: 120, borderLeft: `1px solid ${C.line}`, position: "relative" }}>
             <div style={{ position: "absolute", top: 16, left: 0, height: 26, width: `${stopW}%`, background: "#5a4a22" }} />
             <div style={{ position: "absolute", top: 62, left: 0, height: 26, width: `${liqW}%`, background: "#1b6b39" }} />
           </div>
           <div style={{ marginTop: 18, fontSize: 26, color: C.muted }}>
-            liquidation sits <span style={{ color: C.lens }}>13.1x</span> further than the stop
+            liquidation sits <span style={{ color: C.lens }}>14.9x</span> further than the stop
           </div>
         </div>
       </div>
@@ -418,9 +419,9 @@ const TapScene: React.FC = () => {
 const BracketScene: React.FC = () => {
   const frame = useCurrentFrame();
   const legs = [
-    { k: "ENTRY", v: "1622.06", note: "IOC, 0.5% through the book", y: 0 },
-    { k: "STOP", v: "1661.08", note: "reduce only, market trigger", y: 1 },
-    { k: "TP1", v: "1593", note: "reduce only, market trigger", y: 2 },
+    { k: "ENTRY", v: "70.29", note: "IOC, 0.5% through the book", y: 0 },
+    { k: "STOP", v: "70.96", note: "reduce only, market trigger", y: 1 },
+    { k: "TP1", v: "69.79", note: "reduce only, market trigger", y: 2 },
   ];
   const snap = interpolate(frame, [f(1.2), f(2.4)], [0, 1], { ...clamp, easing: ease });
   return (
@@ -633,7 +634,7 @@ const DiffScene: React.FC = () => {
           <div style={{ marginTop: 18, border: `1px solid rgba(61,255,122,0.3)`, padding: "22px 24px", background: "#050805" }}>
             <div style={{ fontSize: 26, color: C.lens }}>@valuealphacrypto</div>
             <div style={{ fontSize: 19, color: C.muted, marginTop: 12 }}>65 calls graded · 73% hit TP1 · +0.21R</div>
-            <div style={{ fontSize: 19, color: C.muted, marginTop: 6 }}>entry still takeable · stop 1661.08</div>
+            <div style={{ fontSize: 19, color: C.muted, marginTop: 6 }}>entry still takeable · stop 70.96</div>
             <div style={{ fontSize: 19, color: C.ink, marginTop: 16 }}>answer or decline</div>
           </div>
           <div style={{ marginTop: 16, fontSize: 22, color: C.muted }}>whether to answer</div>
@@ -667,8 +668,8 @@ const RiskScene: React.FC = () => {
           <div style={{ height: 18, background: "#5a4a22", width: `${8 + grow * 9}%` }} />
           <div style={{ height: 18, background: "#1b6b39", width: `${8 + grow * 64}%`, marginTop: 16 }} />
           <div style={{ display: "flex", justifyContent: "space-between", marginTop: 16, fontSize: 17, color: C.muted }}>
-            <span>stop 38.85</span>
-            <span style={{ color: C.lens }}>liquidation 508.27 away, 13.1x the stop</span>
+            <span>stop 0.67</span>
+            <span style={{ color: C.lens }}>liquidation 9.96 away, 14.9x the stop</span>
           </div>
         </div>
       </div>
@@ -754,8 +755,33 @@ export const Film: React.FC = () => {
       <Beat from={T.l09[0]} to={T.l10[0]} fade={3}>
         <TapScene />
       </Beat>
-      <Beat from={T.l10[0]} to={T.l12[0]}>
+      <Beat from={T.l10[0]} to={T.l11[0]}>
         <BracketScene />
+      </Beat>
+      <Beat from={T.l11[0]} to={T.l12[0]}>
+        <AbsoluteFill style={{ justifyContent: "center", alignItems: "center" }}>
+          <Room />
+          <div style={{ display: "flex", gap: 60, alignItems: "center", width: 1720 }}>
+            <Lens
+              lines={["FILLED", "SHORT SOL  @valuealphacrypto", `fill ${FILL.px}  oid ${FILL.oid}`, "stop 70.96  TP1 69.79  6x", "dismiss"]}
+              scale={1.7}
+              highlight={[0]}
+              glow={0.8}
+            />
+            <div style={{ width: 760 }}>
+              <Label>hyperliquid testnet, the same tap</Label>
+              <div style={{ marginTop: 18 }}>
+                {([["FILL", FILL.px, "0.31 SOL sold, order 66161771175"], ["STOP", "70.96", "reduce only, resting, order 66161771176"], ["TP1", "69.79", "reduce only, resting, order 66161771177"], ["LIQUIDATION", FILL.liq, "8.1 times further than the stop"]] as [string, string, string][]).map(([k, v, note], i) => (
+                  <div key={k} style={{ display: "flex", gap: 16, alignItems: "baseline", padding: "11px 0", borderBottom: `1px solid ${C.line}`, opacity: useIn(10, 8 + i * 6) }}>
+                    <div style={{ width: 150, fontSize: 12, letterSpacing: "0.14em", color: C.dim }}>{k}</div>
+                    <div style={{ fontSize: 28, color: k === "LIQUIDATION" ? C.muted : C.ink }}>{v}</div>
+                    <div style={{ fontSize: 13, color: C.muted }}>{note}</div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </AbsoluteFill>
       </Beat>
       <Beat from={T.l12[0]} to={T.l13[0]}>
         <VoicemailScene />

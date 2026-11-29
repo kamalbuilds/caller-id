@@ -1,4 +1,5 @@
 import { ExchangeClient, HttpTransport, InfoClient } from '@nktkas/hyperliquid'
+import { privateKeyToAccount } from 'viem/accounts'
 import type { AnswerResult, CallCard, Trader, OrderPlan } from './types.ts'
 import { buildBracket, roundPx } from './order.ts'
 
@@ -26,7 +27,7 @@ export function interpretStatuses(statuses: Status[]): { result: AnswerResult; f
 export function createHyperliquidTrader({ agentKey, testnet }: TraderOptions): Trader {
   const transport = new HttpTransport({ isTestnet: testnet })
   const info = new InfoClient({ transport })
-  const exchange = new ExchangeClient({ transport, wallet: agentKey as never })
+  const exchange = new ExchangeClient({ transport, wallet: privateKeyToAccount(agentKey as `0x${string}`) })
 
   return {
     async placeBracket(card: CallCard, plan: OrderPlan): Promise<AnswerResult> {
@@ -58,5 +59,5 @@ export function createHyperliquidTrader({ agentKey, testnet }: TraderOptions): T
 
 export function createHyperliquidClients({ agentKey, testnet }: TraderOptions) {
   const transport = new HttpTransport({ isTestnet: testnet })
-  return { info: new InfoClient({ transport }), exchange: new ExchangeClient({ transport, wallet: agentKey as never }) }
+  return { info: new InfoClient({ transport }), exchange: new ExchangeClient({ transport, wallet: privateKeyToAccount(agentKey as `0x${string}`) }) }
 }

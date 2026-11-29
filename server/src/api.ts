@@ -215,6 +215,8 @@ export function createServer(deps: ApiDeps): http.Server {
 
     if (req.method === 'GET' && path === '/api/feed') {
       const ctx = await prepareCtx(db, deps)
+      const feedRisk = Number(url.searchParams.get('riskPct'))
+      const risk = RISK_STEPS.includes(feedRisk) ? feedRisk : undefined
       const since = new Date(ctx.nowMs - deps.settings.feedWindowMs).toISOString()
       const answered = new Set(
         (db.prepare('SELECT call_id FROM answers').all() as { call_id: string }[]).map((r) => r.call_id),
@@ -223,7 +225,7 @@ export function createServer(deps: ApiDeps): http.Server {
         (c) => c.dupOf === null && c.postedAt >= since && !answered.has(c.id),
       )
       const cards: CallCard[] = []
-      for (const call of calls) cards.push(await cardForCall(db, call, ctx, deps))
+      for (const call of calls) cards.push(await cardForCall(db, call, ctx, deps, risk))
 
       const positions = db
         .prepare(
