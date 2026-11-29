@@ -8,3 +8,4 @@ spikes/tme/*.html
 *.ehpk
 .progress/FIELD.md
 .progress/field/
+.progress/
