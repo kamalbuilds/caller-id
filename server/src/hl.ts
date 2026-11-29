@@ -17,15 +17,18 @@ export function pickInterval(startMs: number, nowMs: number): '1m' | '15m' | '1h
   return '1h'
 }
 
-export async function info(body: object): Promise<any> {
+export async function info(body: object, backoffMs = 2_000): Promise<any> {
   const url = process.env.HL_INFO_URL || 'https://api.hyperliquid.xyz/info'
-  const res = await fetch(url, {
-    method: 'POST',
-    headers: { 'content-type': 'application/json' },
-    body: JSON.stringify(body),
-  })
-  if (!res.ok) throw new Error(`HL info ${res.status}: ${await res.text()}`)
-  return res.json()
+  for (let attempt = 0; ; attempt++) {
+    const res = await fetch(url, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify(body),
+    })
+    if (res.ok) return res.json()
+    if (res.status !== 429 || attempt >= 5) throw new Error(`HL info ${res.status}: ${await res.text()}`)
+    await new Promise((r) => setTimeout(r, backoffMs * 2 ** attempt))
+  }
 }
 
 export async function meta(): Promise<{ coin: string; maxLeverage: number; szDecimals: number }[]> {
